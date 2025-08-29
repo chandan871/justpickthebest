@@ -1,7 +1,10 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import WhyGadgetGuru from "@/components/WhyGadgetGuru";
 import CategoryCard from "@/components/CategoryCard";
-import { Smartphone, Laptop, Headphones, Gamepad2, Watch, Camera } from "lucide-react";
+import Footer from "@/components/Footer";
+import { Button } from "@/components/ui/button";
+import { Smartphone, Laptop, Headphones, Gamepad2, Watch, Camera, ShoppingCart, Lightbulb, Recycle, ArrowRight } from "lucide-react";
 
 const Index = () => {
   const categories = [
@@ -52,6 +55,30 @@ const Index = () => {
       category: "dslr-cameras",
       icon: <Camera className="h-5 w-5 text-destructive" />,
       gradient: "from-destructive/20 to-secondary/20"
+    },
+    {
+      title: "Best Camera Phones – 2025",
+      description: "Tested low-light, zoom, and portrait shots across 20+ devices...",
+      highlight: "See which phone crushed the competition 📸",
+      category: "camera-phones",
+      icon: <Camera className="h-5 w-5 text-primary" />,
+      gradient: "from-primary/20 to-accent/20"
+    },
+    {
+      title: "Top Used Phones Worth Buying",
+      description: "We handpicked the best second-hand deals for performance & price...",
+      highlight: "Some options are better than new 💡",
+      category: "used-phones",
+      icon: <ShoppingCart className="h-5 w-5 text-secondary" />,
+      gradient: "from-secondary/20 to-warning/20"
+    },
+    {
+      title: "Top 5 Refurbished Phones",
+      description: "Incredible value deals that will make you awe...",
+      highlight: "The prices will surprise you 💰",
+      category: "refurbished-phones",
+      icon: <Recycle className="h-5 w-5 text-success" />,
+      gradient: "from-success/20 to-primary/20"
     }
   ];
 
@@ -61,6 +88,9 @@ const Index = () => {
       
       {/* Hero Section */}
       <HeroSection />
+      
+      {/* Why GadgetGuru Section */}
+      <WhyGadgetGuru />
       
       {/* Categories Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
@@ -90,8 +120,26 @@ const Index = () => {
               />
             ))}
           </div>
+          
+          {/* Explore All Categories CTA */}
+          <div className="text-center mt-16">
+            <Button 
+              size="lg" 
+              variant="outline"
+              className="text-lg px-8 py-6 h-auto border-primary text-primary hover:bg-primary hover:text-primary-foreground group"
+              asChild
+            >
+              <a href="/categories">
+                Checkout All Categories - One might suit your needs
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
+      
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };

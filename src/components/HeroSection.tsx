@@ -56,25 +56,6 @@ const HeroSection = () => {
           </Button>
         </div>
         
-        {/* Stats */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div className="text-center">
-            <div className="text-3xl font-bold text-primary">500+</div>
-            <div className="text-sm text-muted-foreground">Products</div>
-          </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-accent">50K+</div>
-            <div className="text-sm text-muted-foreground">Comparisons</div>
-          </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-secondary">₹2L+</div>
-            <div className="text-sm text-muted-foreground">Saved</div>
-          </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-success">10K+</div>
-            <div className="text-sm text-muted-foreground">Happy Users</div>
-          </div>
-        </div>
       </div>
     </section>
   );
