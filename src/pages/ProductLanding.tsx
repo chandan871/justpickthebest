@@ -259,11 +259,15 @@ const ProductLanding = () => {
                       </Button>
                     </div>
                     <div className="mt-3 flex gap-3">
-                      <Button variant="secondary" className="flex-1">
-                        Compare Prices
+                      <Button variant="secondary" className="flex-1" asChild>
+                        <Link to={`/compare?category=${category}`}>
+                          Compare Prices
+                        </Link>
                       </Button>
-                      <Button variant="secondary" className="flex-1">
-                        Full Specs
+                      <Button variant="secondary" className="flex-1" asChild>
+                        <Link to={`/compare?category=${category}`}>
+                          Full Specs
+                        </Link>
                       </Button>
                     </div>
                   </div>
