@@ -4,6 +4,7 @@ import WhyGadgetGuru from "@/components/WhyGadgetGuru";
 import CategoryCard from "@/components/CategoryCard";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 import { Smartphone, Laptop, Headphones, Gamepad2, Watch, Camera, ShoppingCart, Lightbulb, Recycle, ArrowRight } from "lucide-react";
 
 const Index = () => {
@@ -129,10 +130,10 @@ const Index = () => {
               className="text-lg px-8 py-6 h-auto border-primary text-primary hover:bg-primary hover:text-primary-foreground group"
               asChild
             >
-              <a href="/categories">
+              <Link to="/categories">
                 Checkout All Categories - One might suit your needs
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </a>
+              </Link>
             </Button>
           </div>
         </div>

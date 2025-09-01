@@ -9,9 +9,8 @@ const Navbar = () => {
 
   const navItems = [
     { name: "Home", path: "/" },
-    { name: "Category", path: "/category" },
+    { name: "Categories", path: "/categories" },
     { name: "Compare", path: "/compare" },
-    { name: "About", path: "/about" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
