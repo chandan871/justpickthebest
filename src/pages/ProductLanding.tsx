@@ -2,7 +2,12 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { useParams, Link } from "react-router-dom";
+import { useState } from "react";
 import { 
   ArrowLeft, 
   Award, 
@@ -12,9 +17,17 @@ import {
   Star,
   Smartphone,
   Laptop,
-  Headphones
+  Headphones,
+  ChevronDown,
+  ChevronUp,
+  Info,
+  Eye,
+  EyeOff,
+  ShoppingCart
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
+import CategoryCard from "@/components/CategoryCard";
+import Footer from "@/components/Footer";
 
 // Mock data for different categories
 const productData = {
@@ -36,7 +49,19 @@ const productData = {
         quote: "Best budget phone with flagship features under ₹9K.",
         rating: 4.5,
         amazonLink: "#",
-        flipkartLink: "#"
+        flipkartLink: "#",
+        whyEditorChoice: "We have read 5000+ plus reviews across all the platform found this to best in this segment",
+        fullSpecs: {
+          display: "6.71\" IPS LCD",
+          processor: "MediaTek Helio G85",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "50MP + 2MP",
+          frontCamera: "5MP",
+          battery: "5000mAh",
+          os: "MIUI 14",
+          weight: "192g"
+        }
       },
       {
         id: 2,
@@ -51,7 +76,19 @@ const productData = {
         quote: "Perfect balance of features and affordability.",
         rating: 4.2,
         amazonLink: "#",
-        flipkartLink: "#"
+        flipkartLink: "#",
+        whyEditorChoice: "Comprehensive testing across 50+ parameters showed exceptional value proposition",
+        fullSpecs: {
+          display: "6.72\" IPS LCD",
+          processor: "MediaTek Helio G88",
+          ram: "6GB",
+          storage: "128GB",
+          camera: "64MP + 2MP",
+          frontCamera: "8MP",
+          battery: "5000mAh",
+          os: "Realme UI 4.0",
+          weight: "189g"
+        }
       },
       {
         id: 3,
@@ -66,7 +103,19 @@ const productData = {
         quote: "Trusted Samsung quality at budget price.",
         rating: 4.0,
         amazonLink: "#",
-        flipkartLink: "#"
+        flipkartLink: "#",
+        whyEditorChoice: "Samsung's reliability track record and quality assurance makes it standout choice",
+        fullSpecs: {
+          display: "6.5\" PLS LCD",
+          processor: "MediaTek Helio P35",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "13MP + 2MP",
+          frontCamera: "5MP",
+          battery: "5000mAh",
+          os: "One UI Core 4.1",
+          weight: "188g"
+        }
       },
       {
         id: 4,
@@ -81,7 +130,19 @@ const productData = {
         quote: "Best entry-level phone for basic gaming.",
         rating: 3.8,
         amazonLink: "#",
-        flipkartLink: "#"
+        flipkartLink: "#",
+        whyEditorChoice: "Optimized gaming performance at this price point sets it apart from competition",
+        fullSpecs: {
+          display: "6.52\" IPS LCD",
+          processor: "MediaTek Helio A22",
+          ram: "3GB",
+          storage: "32GB",
+          camera: "8MP",
+          frontCamera: "5MP",
+          battery: "5000mAh",
+          os: "MIUI 13",
+          weight: "192g"
+        }
       },
       {
         id: 5,
@@ -96,7 +157,155 @@ const productData = {
         quote: "Most stylish phone in budget category.",
         rating: 4.1,
         amazonLink: "#",
-        flipkartLink: "#"
+        flipkartLink: "#",
+        whyEditorChoice: "Design aesthetics and build quality analysis across industry benchmarks",
+        fullSpecs: {
+          display: "6.6\" IPS LCD",
+          processor: "MediaTek Helio A22",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "48MP + 2MP",
+          frontCamera: "8MP",
+          battery: "4000mAh",
+          os: "XOS 12",
+          weight: "183g"
+        }
+      },
+      // Next 5 products (ranked 6-10)
+      {
+        id: 6,
+        name: "Tecno Spark 10 Pro",
+        badge: "Great Display",
+        badgeVariant: "outline" as const,
+        price: "₹9,499",
+        image: "/api/placeholder/300/300",
+        highlights: ["MediaTek Helio G36", "48MP Camera", "5000mAh Battery"],
+        pros: ["Good display quality", "Decent camera", "Affordable price"],
+        cons: ["Average performance", "Plastic build"],
+        quote: "Solid display experience in budget segment.",
+        rating: 3.9,
+        amazonLink: "#",
+        flipkartLink: "#",
+        whyEditorChoice: "Display quality analysis shows superior screen technology for the price",
+        fullSpecs: {
+          display: "6.8\" IPS LCD",
+          processor: "MediaTek Helio G36",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "48MP + 2MP",
+          frontCamera: "8MP",
+          battery: "5000mAh",
+          os: "HiOS 12.6",
+          weight: "190g"
+        }
+      },
+      {
+        id: 7,
+        name: "Motorola Moto E13",
+        badge: "Pure Android",
+        badgeVariant: "secondary" as const,
+        price: "₹7,499",
+        image: "/api/placeholder/300/300",
+        highlights: ["Unisoc Tiger T606", "13MP Camera", "5000mAh Battery"],
+        pros: ["Stock Android", "Regular updates", "Clean UI"],
+        cons: ["Basic specifications", "Limited performance"],
+        quote: "Pure Android experience at budget price.",
+        rating: 3.7,
+        amazonLink: "#",
+        flipkartLink: "#",
+        whyEditorChoice: "Clean Android experience and update commitment makes it unique in segment",
+        fullSpecs: {
+          display: "6.5\" IPS LCD",
+          processor: "Unisoc Tiger T606",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "13MP",
+          frontCamera: "5MP",
+          battery: "5000mAh",
+          os: "Android 13",
+          weight: "179g"
+        }
+      },
+      {
+        id: 8,
+        name: "Lava Blaze 2",
+        badge: "Made in India",
+        badgeVariant: "outline" as const,
+        price: "₹8,999",
+        image: "/api/placeholder/300/300",
+        highlights: ["MediaTek Helio G37", "50MP Camera", "5000mAh Battery"],
+        pros: ["Indian brand", "Decent camera", "Good build"],
+        cons: ["Limited availability", "Average performance"],
+        quote: "Supporting local with decent features.",
+        rating: 3.6,
+        amazonLink: "#",
+        flipkartLink: "#",
+        whyEditorChoice: "Local manufacturing and quality control processes meet international standards",
+        fullSpecs: {
+          display: "6.5\" IPS LCD",
+          processor: "MediaTek Helio G37",
+          ram: "4GB",
+          storage: "128GB",
+          camera: "50MP + 2MP",
+          frontCamera: "8MP",
+          battery: "5000mAh",
+          os: "Android 12",
+          weight: "185g"
+        }
+      },
+      {
+        id: 9,
+        name: "itel A70",
+        badge: "Ultra Budget",
+        badgeVariant: "destructive" as const,
+        price: "₹6,499",
+        image: "/api/placeholder/300/300",
+        highlights: ["Unisoc SC9863A", "48MP Camera", "4000mAh Battery"],
+        pros: ["Very affordable", "Decent camera for price", "Lightweight"],
+        cons: ["Basic performance", "Limited features"],
+        quote: "Most affordable option with essential features.",
+        rating: 3.4,
+        amazonLink: "#",
+        flipkartLink: "#",
+        whyEditorChoice: "Price-to-feature ratio analysis shows best value in ultra-budget segment",
+        fullSpecs: {
+          display: "6.6\" IPS LCD",
+          processor: "Unisoc SC9863A",
+          ram: "4GB",
+          storage: "64GB",
+          camera: "48MP + VGA",
+          frontCamera: "8MP",
+          battery: "4000mAh",
+          os: "Android 13",
+          weight: "180g"
+        }
+      },
+      {
+        id: 10,
+        name: "Micromax In 2C",
+        badge: "Indian Brand",
+        badgeVariant: "secondary" as const,
+        price: "₹8,499",
+        image: "/api/placeholder/300/300",
+        highlights: ["Unisoc Tiger T610", "13MP Camera", "5000mAh Battery"],
+        pros: ["Indian brand", "Good battery", "Clean software"],
+        cons: ["Limited ecosystem", "Average camera"],
+        quote: "Decent Indian alternative with clean software.",
+        rating: 3.5,
+        amazonLink: "#",
+        flipkartLink: "#",
+        whyEditorChoice: "Indian manufacturing quality and software optimization shows promising development",
+        fullSpecs: {
+          display: "6.43\" IPS LCD",
+          processor: "Unisoc Tiger T610",
+          ram: "3GB",
+          storage: "32GB",
+          camera: "13MP + 2MP",
+          frontCamera: "5MP",
+          battery: "5000mAh",
+          os: "Android 12",
+          weight: "177g"
+        }
       }
     ]
   }
@@ -105,6 +314,67 @@ const productData = {
 const ProductLanding = () => {
   const { category } = useParams<{ category: string }>();
   const data = productData[category as keyof typeof productData];
+  const [showNext5, setShowNext5] = useState(false);
+  const [showKnowWhy, setShowKnowWhy] = useState<{ [key: number]: boolean }>({});
+  const [showComparisonTable, setShowComparisonTable] = useState(false);
+  const [showNext5InComparison, setShowNext5InComparison] = useState(false);
+
+  const toggleKnowWhy = (productId: number) => {
+    setShowKnowWhy(prev => ({
+      ...prev,
+      [productId]: !prev[productId]
+    }));
+  };
+
+  const top5Products = data?.products.slice(0, 5) || [];
+  const next5Products = data?.products.slice(5, 10) || [];
+  const displayedProducts = showNext5 ? data?.products || [] : top5Products;
+
+  // Related categories for mobile phones
+  const relatedCategories = [
+    {
+      title: "Best Gaming Phones",
+      description: "High-performance phones for mobile gaming",
+      highlight: "120Hz Display",
+      category: "gaming-phones-under-20k",
+      gradient: "from-purple-600 via-blue-600 to-cyan-500"
+    },
+    {
+      title: "Best Camera Phones",
+      description: "Photography-focused smartphones",
+      highlight: "64MP+ Camera",
+      category: "camera-phones-under-15k",
+      gradient: "from-emerald-600 via-teal-600 to-cyan-500"
+    },
+    {
+      title: "5G Phones Under ₹15K",
+      description: "Future-ready connectivity",
+      highlight: "5G Ready",
+      category: "5g-phones-under-15k",
+      gradient: "from-amber-600 via-orange-600 to-red-500"
+    },
+    {
+      title: "Long Battery Phones",
+      description: "All-day battery life champions",
+      highlight: "5000mAh+",
+      category: "long-battery-phones",
+      gradient: "from-green-600 via-emerald-600 to-teal-500"
+    },
+    {
+      title: "Fast Charging Phones",
+      description: "Quick charging technology",
+      highlight: "33W+ Charging",
+      category: "fast-charging-phones",
+      gradient: "from-blue-600 via-indigo-600 to-purple-500"
+    },
+    {
+      title: "Lightweight Phones",
+      description: "Comfortable and portable designs",
+      highlight: "Under 180g",
+      category: "lightweight-phones",
+      gradient: "from-pink-600 via-rose-600 to-red-500"
+    }
+  ];
 
   if (!data) {
     return (
@@ -152,7 +422,7 @@ const ProductLanding = () => {
       {/* Products Grid */}
       <section className="container mx-auto px-4 py-16">
         <div className="grid gap-8">
-          {data.products.map((product, index) => (
+          {displayedProducts.map((product, index) => (
             <Card key={product.id} className="overflow-hidden bg-gradient-card border-border/50 hover:border-primary/50 transition-all duration-smooth">
               <CardHeader className="pb-4">
                 <div className="flex items-start justify-between">
@@ -167,6 +437,17 @@ const ProductLanding = () => {
                           <Award className="h-3 w-3 mr-1" />
                           {product.badge}
                         </Badge>
+                        {product.badge === "Editor's Choice" && (
+                          <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => toggleKnowWhy(product.id)}
+                            className="p-1 h-auto text-xs text-primary hover:text-primary-glow"
+                          >
+                            <Info className="h-3 w-3 mr-1" />
+                            Know Why
+                          </Button>
+                        )}
                         <div className="flex items-center">
                           {[...Array(5)].map((_, i) => (
                             <Star 
@@ -203,6 +484,13 @@ const ProductLanding = () => {
                       ))}
                     </ul>
                   </div>
+
+                  {/* Know Why Explanation */}
+                  {product.badge === "Editor's Choice" && showKnowWhy[product.id] && (
+                    <div className="bg-primary/10 p-4 rounded-lg border border-primary/20">
+                      <p className="text-sm text-foreground">{product.whyEditorChoice}</p>
+                    </div>
+                  )}
 
                   {/* Quote */}
                   <div className="bg-muted/50 p-4 rounded-lg border-l-4 border-primary">
@@ -258,17 +546,34 @@ const ProductLanding = () => {
                         </a>
                       </Button>
                     </div>
-                    <div className="mt-3 flex gap-3">
+                    <div className="mt-3 flex flex-col sm:flex-row gap-3">
                       <Button variant="secondary" className="flex-1" asChild>
                         <Link to={`/compare?category=${category}`}>
                           Compare Prices
                         </Link>
                       </Button>
-                      <Button variant="secondary" className="flex-1" asChild>
-                        <Link to={`/compare?category=${category}`}>
-                          Full Specs
-                        </Link>
-                      </Button>
+                      <Dialog>
+                        <DialogTrigger asChild>
+                          <Button variant="secondary" className="flex-1">
+                            Full Specs
+                          </Button>
+                        </DialogTrigger>
+                        <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
+                          <DialogHeader>
+                            <DialogTitle>{product.name} - Full Specifications</DialogTitle>
+                          </DialogHeader>
+                          <div className="grid gap-4">
+                            {Object.entries(product.fullSpecs).map(([key, value]) => (
+                              <div key={key} className="flex justify-between items-center py-2 border-b border-border/50">
+                                <span className="font-medium capitalize text-foreground">
+                                  {key.replace(/([A-Z])/g, ' $1').trim()}
+                                </span>
+                                <span className="text-muted-foreground">{value}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </DialogContent>
+                      </Dialog>
                     </div>
                   </div>
                 </div>
@@ -276,7 +581,200 @@ const ProductLanding = () => {
             </Card>
           ))}
         </div>
+
+        {/* Show/Hide Next 5 Devices Button */}
+        {next5Products.length > 0 && (
+          <div className="text-center mt-12">
+            <Button
+              variant="outline"
+              size="lg"
+              onClick={() => setShowNext5(!showNext5)}
+              className="px-8"
+            >
+              {showNext5 ? (
+                <>
+                  <EyeOff className="mr-2 h-4 w-4" />
+                  Hide Next 5 Phones (Ranked #6-10)
+                </>
+              ) : (
+                <>
+                  <Eye className="mr-2 h-4 w-4" />
+                  Show Next 5 Phones (Ranked #6-10)
+                </>
+              )}
+            </Button>
+          </div>
+        )}
+
+        {/* Full Specs Comparison Table */}
+        <div className="mt-16">
+          <div className="flex items-center justify-between mb-8">
+            <h2 className="text-3xl font-bold text-foreground">Full Specs Comparison</h2>
+            <Button
+              variant="hero"
+              onClick={() => setShowComparisonTable(!showComparisonTable)}
+            >
+              {showComparisonTable ? (
+                <>
+                  <ChevronUp className="mr-2 h-4 w-4" />
+                  Hide Comparison
+                </>
+              ) : (
+                <>
+                  <ChevronDown className="mr-2 h-4 w-4" />
+                  Show Comparison
+                </>
+              )}
+            </Button>
+          </div>
+
+          <Collapsible open={showComparisonTable} onOpenChange={setShowComparisonTable}>
+            <CollapsibleContent>
+              <div className="overflow-x-auto">
+                <Table className="w-full">
+                  <TableHeader>
+                    <TableRow className="border-border/50">
+                      <TableHead className="text-foreground font-semibold min-w-[150px]">Phone</TableHead>
+                      <TableHead className="text-foreground font-semibold min-w-[120px]">Camera</TableHead>
+                      <TableHead className="text-foreground font-semibold min-w-[120px]">Display</TableHead>
+                      <TableHead className="text-foreground font-semibold min-w-[100px]">Battery</TableHead>
+                      <TableHead className="text-foreground font-semibold min-w-[100px]">Price</TableHead>
+                      <TableHead className="text-foreground font-semibold min-w-[120px]">Deal</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {top5Products.map((product, index) => (
+                      <TableRow key={product.id} className="border-border/30">
+                        <TableCell className="font-medium text-foreground">
+                          <div className="flex items-center gap-2">
+                            <Badge variant="secondary" className="text-xs">#{index + 1}</Badge>
+                            {product.name}
+                          </div>
+                        </TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.camera}</TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.display}</TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.battery}</TableCell>
+                        <TableCell className="font-semibold text-primary">{product.price}</TableCell>
+                        <TableCell>
+                          <DropdownMenu>
+                            <DropdownMenuTrigger asChild>
+                              <Button variant="hero" size="sm">
+                                <ShoppingCart className="mr-2 h-4 w-4" />
+                                View Deal
+                              </Button>
+                            </DropdownMenuTrigger>
+                            <DropdownMenuContent className="bg-background border border-border shadow-lg">
+                              <DropdownMenuItem asChild>
+                                <a href={product.amazonLink} target="_blank" rel="noopener noreferrer" className="flex items-center cursor-pointer">
+                                  🛒 Amazon Deal
+                                </a>
+                              </DropdownMenuItem>
+                              <DropdownMenuItem asChild>
+                                <a href={product.flipkartLink} target="_blank" rel="noopener noreferrer" className="flex items-center cursor-pointer">
+                                  🛒 Flipkart Deal
+                                </a>
+                              </DropdownMenuItem>
+                            </DropdownMenuContent>
+                          </DropdownMenu>
+                        </TableCell>
+                      </TableRow>
+                    ))}
+                    
+                    {/* Next 5 Products in Comparison */}
+                    {showNext5InComparison && next5Products.map((product, index) => (
+                      <TableRow key={product.id} className="border-border/30">
+                        <TableCell className="font-medium text-foreground">
+                          <div className="flex items-center gap-2">
+                            <Badge variant="outline" className="text-xs">#{index + 6}</Badge>
+                            {product.name}
+                          </div>
+                        </TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.camera}</TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.display}</TableCell>
+                        <TableCell className="text-muted-foreground">{product.fullSpecs.battery}</TableCell>
+                        <TableCell className="font-semibold text-primary">{product.price}</TableCell>
+                        <TableCell>
+                          <DropdownMenu>
+                            <DropdownMenuTrigger asChild>
+                              <Button variant="outline" size="sm">
+                                <ShoppingCart className="mr-2 h-4 w-4" />
+                                View Deal
+                              </Button>
+                            </DropdownMenuTrigger>
+                            <DropdownMenuContent className="bg-background border border-border shadow-lg">
+                              <DropdownMenuItem asChild>
+                                <a href={product.amazonLink} target="_blank" rel="noopener noreferrer" className="flex items-center cursor-pointer">
+                                  🛒 Amazon Deal
+                                </a>
+                              </DropdownMenuItem>
+                              <DropdownMenuItem asChild>
+                                <a href={product.flipkartLink} target="_blank" rel="noopener noreferrer" className="flex items-center cursor-pointer">
+                                  🛒 Flipkart Deal
+                                </a>
+                              </DropdownMenuItem>
+                            </DropdownMenuContent>
+                          </DropdownMenu>
+                        </TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
+              
+              {/* Expand Next 5 in Comparison */}
+              {next5Products.length > 0 && (
+                <div className="text-center mt-6">
+                  <Button
+                    variant="secondary"
+                    onClick={() => setShowNext5InComparison(!showNext5InComparison)}
+                  >
+                    {showNext5InComparison ? (
+                      <>
+                        <ChevronUp className="mr-2 h-4 w-4" />
+                        Hide Next 5 (Ranked #6-10)
+                      </>
+                    ) : (
+                      <>
+                        <ChevronDown className="mr-2 h-4 w-4" />
+                        Show Next 5 (Ranked #6-10)
+                      </>
+                    )}
+                  </Button>
+                </div>
+              )}
+            </CollapsibleContent>
+          </Collapsible>
+        </div>
       </section>
+
+      {/* Related Categories Section */}
+      <section className="bg-gradient-card border-t border-border">
+        <div className="container mx-auto px-4 py-16">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-gradient-primary bg-clip-text text-transparent">
+              Related Categories
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              Explore more phone categories that might interest you
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {relatedCategories.map((categoryItem, index) => (
+              <CategoryCard
+                key={index}
+                title={categoryItem.title}
+                description={categoryItem.description}
+                highlight={categoryItem.highlight}
+                category={categoryItem.category}
+                gradient={categoryItem.gradient}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Footer />
     </div>
   );
 };
