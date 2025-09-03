@@ -29,6 +29,18 @@ import Navbar from "@/components/Navbar";
 import CategoryCard from "@/components/CategoryCard";
 import Footer from "@/components/Footer";
 
+// Import product images
+import redmi12cImage from "@/assets/redmi-12c.jpg";
+import realmeC55Image from "@/assets/realme-c55.jpg";
+import samsungM04Image from "@/assets/samsung-m04.jpg";
+import tecnoSpark10cImage from "@/assets/tecno-spark-10c.jpg";
+import infinixHot30iImage from "@/assets/infinix-hot-30i.jpg";
+import pocoM6ProImage from "@/assets/poco-m6-pro.jpg";
+import nokiaC32Image from "@/assets/nokia-c32.jpg";
+import redmiA3Image from "@/assets/redmi-a3.jpg";
+import lavaBlaze2Image from "@/assets/lava-blaze-2.jpg";
+import itelA70Image from "@/assets/itel-a70.jpg";
+
 // Mock data for different categories
 const productData = {
   "phones-under-10k": {
