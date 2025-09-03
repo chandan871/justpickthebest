@@ -425,15 +425,15 @@ const ProductLanding = () => {
           {displayedProducts.map((product, index) => (
             <Card key={product.id} className="overflow-hidden bg-gradient-card border-border/50 hover:border-primary/50 transition-all duration-smooth">
               <CardHeader className="pb-4">
-                <div className="flex items-start justify-between">
-                  <div className="flex items-center">
-                    <div className="bg-primary text-primary-foreground w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 text-lg">
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+                  <div className="flex items-center flex-1 min-w-0">
+                    <div className="bg-primary text-primary-foreground w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 text-lg flex-shrink-0">
                       {index + 1}
                     </div>
-                    <div>
-                      <h3 className="text-2xl font-bold text-foreground">{product.name}</h3>
-                      <div className="flex items-center mt-2">
-                        <Badge variant={product.badgeVariant} className="mr-3">
+                    <div className="min-w-0 flex-1">
+                      <h3 className="text-xl md:text-2xl font-bold text-foreground truncate">{product.name}</h3>
+                      <div className="flex flex-wrap items-center mt-2 gap-2">
+                        <Badge variant={product.badgeVariant} className="flex items-center">
                           <Award className="h-3 w-3 mr-1" />
                           {product.badge}
                         </Badge>
@@ -460,16 +460,16 @@ const ProductLanding = () => {
                       </div>
                     </div>
                   </div>
-                  <div className="text-right">
-                    <div className="text-3xl font-bold text-primary">{product.price}</div>
-                    <Button size="sm" variant="hero" className="mt-2">
+                  <div className="flex flex-col items-center sm:items-end flex-shrink-0">
+                    <div className="text-2xl md:text-3xl font-bold text-primary">{product.price}</div>
+                    <Button size="sm" variant="hero" className="mt-2 w-full sm:w-auto">
                       Get Best Deal
                     </Button>
                   </div>
                 </div>
               </CardHeader>
               
-              <CardContent className="grid md:grid-cols-2 gap-8">
+              <CardContent className="grid md:grid-cols-2 gap-8 md:items-start">
                 {/* Left Column */}
                 <div className="space-y-6">
                   {/* Highlights */}
@@ -548,7 +548,7 @@ const ProductLanding = () => {
                     </div>
                     <div className="mt-3 flex flex-col sm:flex-row gap-3">
                       <Button variant="secondary" className="flex-1" asChild>
-                        <Link to={`/compare?category=${category}`}>
+                        <Link to={`/compare?category=${category}&from=product-landing`}>
                           Compare Prices
                         </Link>
                       </Button>
@@ -761,14 +761,15 @@ const ProductLanding = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {relatedCategories.map((categoryItem, index) => (
-              <CategoryCard
-                key={index}
-                title={categoryItem.title}
-                description={categoryItem.description}
-                highlight={categoryItem.highlight}
-                category={categoryItem.category}
-                gradient={categoryItem.gradient}
-              />
+              <Link to={`/products/${categoryItem.category}`} key={index}>
+                <CategoryCard
+                  title={categoryItem.title}
+                  description={categoryItem.description}
+                  highlight={categoryItem.highlight}
+                  category={categoryItem.category}
+                  gradient={categoryItem.gradient}
+                />
+              </Link>
             ))}
           </div>
         </div>

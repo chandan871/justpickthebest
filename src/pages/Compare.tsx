@@ -1,12 +1,12 @@
 import { useState, useEffect } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams, useNavigate, Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { Search, X, ExternalLink, TrendingDown, Star } from "lucide-react";
+import { Search, X, ExternalLink, TrendingDown, Star, ArrowLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -88,10 +88,15 @@ const storeInfo = {
 
 export default function Compare() {
   const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
   const [selectedProducts, setSelectedProducts] = useState<any[]>([]);
   const [searchTerm, setSearchTerm] = useState("");
   const [searchResults, setSearchResults] = useState<any[]>([]);
   const [showSearch, setShowSearch] = useState(false);
+  
+  // Check if user came from product landing page
+  const fromProductLanding = searchParams.get("from") === "product-landing";
+  const sourceCategory = searchParams.get("category");
 
   useEffect(() => {
     // Pre-fill products based on category
@@ -146,14 +151,35 @@ export default function Compare() {
       
       <main className="container mx-auto px-4 py-8">
         {/* Header */}
-        <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold mb-4">
-            {categoryTitle ? `Compare ${categoryTitle}` : "Compare Products"}
-          </h1>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Compare specifications, prices, and find the best deals across multiple stores. 
-            Get instant price comparison and detailed spec analysis.
-          </p>
+        <div className="mb-8">
+          {/* Back Navigation */}
+          {fromProductLanding && sourceCategory ? (
+            <Link 
+              to={`/products/${sourceCategory}`} 
+              className="inline-flex items-center text-primary hover:text-primary-glow mb-6 transition-colors duration-300"
+            >
+              <ArrowLeft className="mr-2 h-4 w-4" />
+              Back to {sourceCategory.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase())}
+            </Link>
+          ) : (
+            <Link 
+              to="/" 
+              className="inline-flex items-center text-primary hover:text-primary-glow mb-6 transition-colors duration-300"
+            >
+              <ArrowLeft className="mr-2 h-4 w-4" />
+              Back to Home
+            </Link>
+          )}
+          
+          <div className="text-center">
+            <h1 className="text-4xl font-bold mb-4">
+              {categoryTitle ? `Compare ${categoryTitle}` : "Compare Products"}
+            </h1>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Compare specifications, prices, and find the best deals across multiple stores. 
+              Get instant price comparison and detailed spec analysis.
+            </p>
+          </div>
         </div>
 
         {/* Search Section */}
