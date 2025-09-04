@@ -513,6 +513,19 @@ const ProductLanding = () => {
           {displayedProducts.map((product, index) => (
             <Card key={product.id} className="overflow-hidden bg-gradient-card border-border/50 hover:border-primary/50 transition-all duration-smooth">
               <CardHeader className="pb-4">
+                {/* Mobile Image - Shows first on mobile */}
+                <div className="block sm:hidden mb-4">
+                  <div className="flex justify-center">
+                    <div className="w-48 h-48 bg-gradient-subtle rounded-lg flex items-center justify-center overflow-hidden">
+                      <img 
+                        src={product.image} 
+                        alt={product.name}
+                        className="w-full h-full object-contain hover:scale-105 transition-transform duration-smooth"
+                      />
+                    </div>
+                  </div>
+                </div>
+
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
                   <div className="flex items-center flex-1 min-w-0">
                     <div className="bg-primary text-primary-foreground w-8 h-8 rounded-full flex items-center justify-center font-bold mr-4 text-lg flex-shrink-0">
@@ -558,8 +571,8 @@ const ProductLanding = () => {
               </CardHeader>
               
               <CardContent className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                {/* Product Image */}
-                <div className="flex justify-center lg:justify-start">
+                {/* Desktop Image - Hidden on mobile */}
+                <div className="hidden sm:flex justify-center lg:justify-start">
                   <div className="w-48 h-48 md:w-56 md:h-56 lg:w-full lg:h-64 bg-gradient-subtle rounded-lg flex items-center justify-center overflow-hidden">
                     <img 
                       src={product.image} 
