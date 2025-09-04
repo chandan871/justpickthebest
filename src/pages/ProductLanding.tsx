@@ -6,6 +6,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useParams, Link } from "react-router-dom";
 import { useState } from "react";
 import { 
@@ -40,6 +41,80 @@ import nokiaC32Image from "@/assets/nokia-c32.jpg";
 import redmiA3Image from "@/assets/redmi-a3.jpg";
 import lavaBlaze2Image from "@/assets/lava-blaze-2.jpg";
 import itelA70Image from "@/assets/itel-a70.jpg";
+
+// FAQ data for different categories
+const getFAQData = (category: string | undefined) => {
+  const categoryFAQs: { [key: string]: Array<{ question: string; answer: string }> } = {
+    "phones-under-10k": [
+      {
+        question: "Which is the best phone under ₹10,000 for gaming?",
+        answer: "The Poco C50 stands out as the best gaming phone under ₹10,000 with its MediaTek Helio A22 processor optimized for gaming performance. It offers decent gaming experience for popular mobile games at budget-friendly price."
+      },
+      {
+        question: "Which is the best camera phone under ₹10,000?",
+        answer: "The Redmi 12C offers the best camera experience under ₹10,000 with its 50MP AI camera system. It captures detailed photos in good lighting conditions and has various AI-enhanced photography modes."
+      },
+      {
+        question: "Which brand phone is best under ₹10,000?",
+        answer: "Xiaomi (Redmi) offers the best overall value under ₹10,000 with phones like Redmi 12C. Samsung Galaxy M04 is also reliable for those preferring Samsung's quality and software experience."
+      },
+      {
+        question: "Can I get a 5G phone under ₹10,000?",
+        answer: "Currently, true 5G phones under ₹10,000 are rare and often compromise on other features. Most phones in this segment offer 4G LTE which is sufficient for current network infrastructure in most areas."
+      },
+      {
+        question: "Are phones under ₹10,000 good for students?",
+        answer: "Yes, phones under ₹10,000 are excellent for students. They offer essential features like good battery life, decent cameras for notes/photos, and sufficient performance for social media, online classes, and basic apps."
+      }
+    ],
+    "gaming-phones-under-20k": [
+      {
+        question: "Which is the best gaming phone under ₹20,000?",
+        answer: "Gaming phones under ₹20,000 typically feature high-refresh displays, powerful processors, and good cooling systems for extended gaming sessions."
+      },
+      {
+        question: "Do gaming phones under ₹20,000 support 90Hz or 120Hz displays?",
+        answer: "Yes, many gaming phones in this price range support 90Hz or 120Hz displays for smoother gameplay and better visual experience."
+      },
+      {
+        question: "Which processor is best for gaming under ₹20,000?",
+        answer: "MediaTek Dimensity and Snapdragon 7-series processors offer excellent gaming performance in this price segment."
+      },
+      {
+        question: "Do these phones have good cooling systems?",
+        answer: "Most gaming phones under ₹20,000 feature basic cooling systems or heat dissipation designs to manage thermal performance during gaming."
+      },
+      {
+        question: "Can I play PUBG and COD Mobile smoothly?",
+        answer: "Yes, phones under ₹20,000 can run popular games like PUBG Mobile and COD Mobile at medium to high settings smoothly."
+      }
+    ],
+    "camera-phones-under-15k": [
+      {
+        question: "Which phone has the best camera under ₹15,000?",
+        answer: "Camera phones under ₹15,000 typically feature 64MP+ main sensors with additional ultra-wide and macro lenses for versatile photography."
+      },
+      {
+        question: "Do these phones support night mode photography?",
+        answer: "Yes, most camera-focused phones under ₹15,000 include night mode or low-light photography features for better shots in dark conditions."
+      },
+      {
+        question: "Can I record 4K videos with these phones?",
+        answer: "Many phones under ₹15,000 support 4K video recording, though some may be limited to 1080p depending on the specific model and processor."
+      },
+      {
+        question: "Are the selfie cameras good on these phones?",
+        answer: "Yes, camera phones under ₹15,000 typically feature high-resolution front cameras (16MP+) with beauty modes and portrait features."
+      },
+      {
+        question: "Do they have optical image stabilization (OIS)?",
+        answer: "OIS is rare in phones under ₹15,000, but many offer electronic image stabilization (EIS) for stable video recording."
+      }
+    ]
+  };
+
+  return categoryFAQs[category || "phones-under-10k"] || categoryFAQs["phones-under-10k"];
+};
 
 // Mock data for different categories
 const productData = {
@@ -757,6 +832,52 @@ const ProductLanding = () => {
             </CollapsibleContent>
           </Collapsible>
         </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="container mx-auto px-4 py-16">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-gradient-primary bg-clip-text text-transparent">
+            Frequently Asked Questions
+          </h2>
+          <p className="text-xl text-muted-foreground">
+            Common questions about {data.title.toLowerCase()}
+          </p>
+        </div>
+        
+        <div className="max-w-4xl mx-auto">
+          <Accordion type="single" collapsible className="space-y-4">
+            {getFAQData(category).map((faq, index) => (
+              <AccordionItem key={index} value={`item-${index}`} className="border border-border rounded-lg bg-gradient-card px-6">
+                <AccordionTrigger className="text-left text-lg font-semibold text-foreground hover:text-primary hover:no-underline py-6">
+                  {faq.question}
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+                  {faq.answer}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
+        
+        {/* JSON-LD Schema for FAQ */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": getFAQData(category).map((faq) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.answer
+                }
+              }))
+            })
+          }}
+        />
       </section>
 
       {/* Related Categories Section */}
