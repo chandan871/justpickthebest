@@ -56,7 +56,7 @@ const productData = {
         badge: "Editor's Choice",
         badgeVariant: "default" as const,
         price: "₹8,999",
-        image: "/api/placeholder/300/300",
+        image: redmi12cImage,
         highlights: ["MediaTek Helio G85", "50MP AI Camera", "5000mAh Battery"],
         pros: ["Great performance for price", "Excellent camera quality", "Long battery life"],
         cons: ["Plastic build", "No fast charging"],
@@ -83,7 +83,7 @@ const productData = {
         badge: "Best Value",
         badgeVariant: "secondary" as const,
         price: "₹9,999",
-        image: "/api/placeholder/300/300",
+        image: realmeC55Image,
         highlights: ["MediaTek Helio G88", "64MP Camera", "33W Fast Charging"],
         pros: ["Fast charging support", "Good display quality", "Reliable performance"],
         cons: ["Limited storage", "Average low-light camera"],
@@ -110,7 +110,7 @@ const productData = {
         badge: "Most Reliable",
         badgeVariant: "outline" as const,
         price: "₹7,999",
-        image: "/api/placeholder/300/300",
+        image: samsungM04Image,
         highlights: ["MediaTek Helio P35", "13MP Dual Camera", "5000mAh Battery"],
         pros: ["Samsung reliability", "Clean UI", "Good build quality"],
         cons: ["Slower processor", "Limited RAM"],
@@ -137,7 +137,7 @@ const productData = {
         badge: "Gaming Focus",
         badgeVariant: "destructive" as const,
         price: "₹6,999",
-        image: "/api/placeholder/300/300",
+        image: pocoM6ProImage,
         highlights: ["MediaTek Helio A22", "8MP Camera", "5000mAh Battery"],
         pros: ["Affordable price", "Decent gaming", "Good battery"],
         cons: ["Basic camera", "Limited features"],
@@ -164,7 +164,7 @@ const productData = {
         badge: "Best Design",
         badgeVariant: "outline" as const,
         price: "₹8,499",
-        image: "/api/placeholder/300/300",
+        image: infinixHot30iImage,
         highlights: ["MediaTek Helio A22", "48MP Camera", "4000mAh Battery"],
         pros: ["Attractive design", "Good camera app", "Lightweight"],
         cons: ["Average performance", "Smaller battery"],
@@ -192,7 +192,7 @@ const productData = {
         badge: "Great Display",
         badgeVariant: "outline" as const,
         price: "₹9,499",
-        image: "/api/placeholder/300/300",
+        image: tecnoSpark10cImage,
         highlights: ["MediaTek Helio G36", "48MP Camera", "5000mAh Battery"],
         pros: ["Good display quality", "Decent camera", "Affordable price"],
         cons: ["Average performance", "Plastic build"],
@@ -219,7 +219,7 @@ const productData = {
         badge: "Pure Android",
         badgeVariant: "secondary" as const,
         price: "₹7,499",
-        image: "/api/placeholder/300/300",
+        image: nokiaC32Image,
         highlights: ["Unisoc Tiger T606", "13MP Camera", "5000mAh Battery"],
         pros: ["Stock Android", "Regular updates", "Clean UI"],
         cons: ["Basic specifications", "Limited performance"],
@@ -246,7 +246,7 @@ const productData = {
         badge: "Made in India",
         badgeVariant: "outline" as const,
         price: "₹8,999",
-        image: "/api/placeholder/300/300",
+        image: lavaBlaze2Image,
         highlights: ["MediaTek Helio G37", "50MP Camera", "5000mAh Battery"],
         pros: ["Indian brand", "Decent camera", "Good build"],
         cons: ["Limited availability", "Average performance"],
@@ -273,7 +273,7 @@ const productData = {
         badge: "Ultra Budget",
         badgeVariant: "destructive" as const,
         price: "₹6,499",
-        image: "/api/placeholder/300/300",
+        image: itelA70Image,
         highlights: ["Unisoc SC9863A", "48MP Camera", "4000mAh Battery"],
         pros: ["Very affordable", "Decent camera for price", "Lightweight"],
         cons: ["Basic performance", "Limited features"],
@@ -300,7 +300,7 @@ const productData = {
         badge: "Indian Brand",
         badgeVariant: "secondary" as const,
         price: "₹8,499",
-        image: "/api/placeholder/300/300",
+        image: redmiA3Image,
         highlights: ["Unisoc Tiger T610", "13MP Camera", "5000mAh Battery"],
         pros: ["Indian brand", "Good battery", "Clean software"],
         cons: ["Limited ecosystem", "Average camera"],
@@ -557,9 +557,20 @@ const ProductLanding = () => {
                 </div>
               </CardHeader>
               
-              <CardContent className="grid md:grid-cols-2 gap-8 md:items-start">
-                {/* Left Column */}
-                <div className="space-y-6">
+              <CardContent className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                {/* Product Image */}
+                <div className="flex justify-center lg:justify-start">
+                  <div className="w-48 h-48 md:w-56 md:h-56 lg:w-full lg:h-64 bg-gradient-subtle rounded-lg flex items-center justify-center overflow-hidden">
+                    <img 
+                      src={product.image} 
+                      alt={product.name}
+                      className="w-full h-full object-contain hover:scale-105 transition-transform duration-smooth"
+                    />
+                  </div>
+                </div>
+                
+                {/* Left Column - Product Details */}
+                <div className="lg:col-span-2 space-y-6">
                   {/* Highlights */}
                   <div>
                     <h4 className="font-semibold text-lg mb-3 text-foreground">Highlights</h4>
