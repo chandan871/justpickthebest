@@ -25,7 +25,7 @@ const Footer = () => {
     { name: "Privacy Policy", href: "/privacy" },
     { name: "Terms of Service", href: "/terms" },
     { name: "Cookie Policy", href: "/cookies" },
-    { name: "Affiliate Disclosure", href: "/affiliate-disclosure" }
+    { name: "Affiliate Disclosure", href: "/about#affiliate-disclosure" }
   ];
 
   return (
