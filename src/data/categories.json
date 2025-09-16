@@ -1,0 +1,397 @@
+{
+  "mobiles": {
+    "title": "Mobiles",
+    "gradient": "from-blue-500/20 to-cyan-500/20",
+    "items": [
+      {
+        "title": "Best Phones Under ₹10k – 2025 Picks",
+        "description": "We compared 30+ budget phones to find the best 5...",
+        "highlight": "Rank #1 might surprise you 👀",
+        "category": "Mobiles",
+        "subcategory": "Best Phones Under ₹10,000",
+        "url": "best-phones-under-10000",
+        "gradient": "from-primary/20 to-accent/20"
+      },
+      {
+    "title": "Best phones with 6000mAh battery under ₹12,000",
+    "description": "For heavy users, we handpicked the top 5 long-lasting phones under 12k.",
+    "highlight": "Battery beasts ⚡️",
+    "category": "Mobiles",
+    "subcategory": "best-battery-phones-under-12000",
+    "gradient": "from-primary/20 to-accent/20"
+  },
+  {
+    "title": "Best compact phones under 6 inches (one-hand use)",
+    "description": "Small, powerful, and pocket-friendly phones for 2025.",
+    "highlight": "One-hand champs 🤏",
+    "category": "Mobiles",
+    "subcategory": "phones-under-5k",
+    "gradient": "from-primary/20 to-accent/20"
+  },
+  {
+    "title": "Best camera phones for vlogging under ₹20,000",
+    "description": "Top 5 phones with great video stabilization and cameras for creators.",
+    "highlight": "Vlog-ready 📸",
+    "category": "Mobiles",
+    "subcategory": "phones-under-20k",
+    "gradient": "from-primary/20 to-accent/20"
+  },
+      {
+        "title": "Best Camera Phones – 2025",
+        "description": "Tested low-light, zoom, and portrait shots across 20+ devices...",
+        "highlight": "See which phone crushed the competition 📸",
+        "category": "camera-phones",
+        "gradient": "from-primary/20 to-accent/20"
+      },
+      {
+        "title": "Best Camera Phones under ₹10K",
+        "description": "Tested low-light, zoom, and portrait shots across 20+ devices to find the perfect budget camera phones.",
+        "highlight": "See which phone crushed the competition 📸",
+        "category": "phones-under-10k"
+      },
+      {
+        "title": "Top 5 Phones with Long-lasting Battery",
+        "description": "Comprehensive battery tests to find phones that actually last all day with heavy usage.",
+        "highlight": "Real-world battery champions ⚡",
+        "category": "long-battery-phones"
+      },
+      {
+        "title": "Best 5G Phones under ₹15K",
+        "description": "Future-ready 5G phones that deliver speed without breaking the bank.",
+        "highlight": "Lightning-fast connectivity 🚀",
+        "category": "5g-phones-15k"
+      }
+    ]
+  },
+  "usedPhones": {
+    "title": "Used Phones",
+    "gradient": "from-amber-500/20 to-yellow-500/20",
+    "items": [
+      {
+        "title": "Top Used Phones Worth Buying",
+        "description": "We handpicked the best second-hand deals for performance & price...",
+        "highlight": "Some options are better than new 💡",
+        "category": "used-phones",
+        "gradient": "from-secondary/20 to-warning/20"
+      },
+      {
+        "title": "Top Verified Used Phones under ₹8K",
+        "description": "Carefully verified second-hand phones that offer incredible value.",
+        "highlight": "Smart savings, verified quality ✅",
+        "category": "used-phones-8k"
+      },
+      {
+        "title": "Best Value-for-Money Used iPhones",
+        "description": "Pre-owned iPhones that deliver premium experience at budget prices.",
+        "highlight": "Apple quality for less 🍎",
+        "category": "used-iphones"
+      }
+    ]
+  },
+  "refurbishedPhones": {
+    "title": "Refurbished Phones",
+    "gradient": "from-indigo-500/20 to-purple-500/20",
+    "items": [
+      {
+        "title": "Top 5 Refurbished Phones",
+        "description": "Incredible value deals that will make you awe...",
+        "highlight": "The prices will surprise you 💰",
+        "category": "refurbished-phones",
+        "gradient": "from-success/20 to-primary/20"
+      },
+      {
+        "title": "Best Refurbished Flagship Phones",
+        "description": "Premium flagship phones professionally refurbished to like-new condition.",
+        "highlight": "Flagship features, fraction of cost 💎",
+        "category": "refurbished-flagship"
+      },
+      {
+        "title": "Budget-Friendly Refurbished Phones",
+        "description": "Reliable refurbished phones that won't break your budget.",
+        "highlight": "Quality phones, unbeatable prices 💰",
+        "category": "budget-refurbished"
+      }
+    ]
+  },
+  "tablets": {
+    "title": "Tablets",
+    "gradient": "from-orange-500/20 to-red-500/20",
+    "items": [
+      {
+    "title": "Best tablets with stylus under ₹20,000",
+    "description": "Perfect for note-taking, drawing, and productivity.",
+    "highlight": "Stylus ready ✍️",
+    "category": "Tablets",
+    "subcategory": "tablets-stylus-20000",
+    "gradient": "from-primary/20 to-accent/20"
+  },
+  {
+    "title": "Best tablets for kids with parental control",
+    "description": "Safe, fun, and kid-friendly tablets for learning.",
+    "highlight": "Kid-proof 👶",
+    "category": "Tablets",
+    "subcategory": "kids-tablets-parental-control",
+    "gradient": "from-primary/20 to-accent/20"
+  },
+  {
+    "title": "Best tablets for reading & note-taking",
+    "description": "Lightweight tablets for students and book lovers.",
+    "highlight": "Study & read 📚",
+    "category": "Tablets",
+    "subcategory": "tablets-reading-note-taking",
+    "gradient": "from-primary/20 to-accent/20"
+  }
+    ]
+  },
+  "laptops": {
+    "title": "Laptops",
+    "gradient": "from-purple-500/20 to-pink-500/20",
+    "items": [
+      {
+    "title": "Best lightweight laptops under 1.5kg for students",
+    "description": "Ultra-portable laptops that won’t weigh down your backpack.",
+    "highlight": "Carry anywhere 🎒",
+    "category": "Laptops",
+    "subcategory": "lightweight-laptops-students",
+    "gradient": "from-secondary/20 to-primary/20"
+  },
+  {
+    "title": "Best laptops with backlit keyboard under ₹40,000",
+    "description": "Perfect for night owls and coders who work late hours.",
+    "highlight": "Glowing keyboards ✨",
+    "category": "Laptops",
+    "subcategory": "backlit-laptops-40000",
+    "gradient": "from-secondary/20 to-primary/20"
+  },
+  {
+    "title": "Best budget laptops for coding under ₹35,000",
+    "description": "We compared 20+ laptops to find the best for programming beginners.",
+    "highlight": "Code-ready 💻",
+    "category": "Laptops",
+    "subcategory": "budget-laptops-coding-35000",
+    "gradient": "from-secondary/20 to-primary/20"
+  },
+      {
+        "title": "Best Gaming Laptops Under ₹50k",
+        "description": "Performance laptops that won't break the bank...",
+        "highlight": "RTX graphics at budget price ⚡",
+        "category": "gaming-laptops",
+        "gradient": "from-secondary/20 to-primary/20"
+      },
+      {
+        "title": "Best Laptop under ₹15K",
+        "description": "Surprisingly capable laptops for basic computing needs without compromising on quality.",
+        "highlight": "Budget computing champions 💻",
+        "category": "laptops-15k"
+      },
+      {
+        "title": "Best Laptops for Students under ₹25K",
+        "description": "Perfect balance of performance, portability, and price for student needs.",
+        "highlight": "Study-ready powerhouses 📚",
+        "category": "student-laptops-25k"
+      },
+      {
+        "title": "Gaming Laptops under ₹50K",
+        "description": "Gaming-capable machines that won't empty your wallet completely.",
+        "highlight": "Game on without breaking bank 🎮",
+        "category": "gaming-laptops-50k"
+      }
+    ]
+  },
+  "headsets": {
+    "title": "Headsets & Audio",
+    "gradient": "from-green-500/20 to-emerald-500/20",
+    "items": [
+      {
+    "title": "Best neckband earphones with 30+ hrs battery",
+    "description": "We tested earphones with marathon battery life for non-stop music.",
+    "highlight": "Endless playback 🎶",
+    "category": "Earphones",
+    "subcategory": "neckband-earphones-battery",
+    "gradient": "from-primary/20 to-secondary/20"
+  },
+  {
+    "title": "Best gaming earphones under ₹2,000",
+    "description": "Low-latency earphones for lag-free gaming sessions.",
+    "highlight": "Zero lag 🎮",
+    "category": "Earphones",
+    "subcategory": "gaming-earphones-2000",
+    "gradient": "from-primary/20 to-secondary/20"
+  },
+  {
+    "title": "Best TWS earbuds with ANC under ₹5,000",
+    "description": "Noise-cancelling earbuds for distraction-free music.",
+    "highlight": "Silence the noise 🔇",
+    "category": "Earphones",
+    "subcategory": "tws-earbuds-anc-5000",
+    "gradient": "from-primary/20 to-secondary/20"
+  },
+      {
+        "title": "Premium Headphones Under ₹5k",
+        "description": "Studio-quality sound without the premium price...",
+        "highlight": "Audiophile approved choices 🎵",
+        "category": "premium-headphones",
+        "gradient": "from-accent/20 to-secondary/20"
+      },
+      {
+        "title": "Best Wireless Earbuds under ₹2K",
+        "description": "Crystal-clear audio quality without the premium price tag.",
+        "highlight": "Wireless freedom for less 🎵",
+        "category": "wireless-earbuds-2k"
+      },
+      {
+        "title": "Top 5 Gaming Headsets under ₹5K",
+        "description": "Immersive gaming audio with clear mic communication for competitive gaming.",
+        "highlight": "Hear every footstep 🎧",
+        "category": "gaming-headsets-5k"
+      }
+    ]
+  },
+  "Smart TVs": {
+    "title": "Smart TVs",
+    "gradient": "from-orange-500/20 to-red-500/20",
+    "items": [
+      {
+    "title": "Best 43-inch Smart TVs under ₹25,000",
+    "description": "Big screen entertainment without breaking your budget.",
+    "highlight": "Perfect size 📺",
+    "category": "Smart TVs",
+    "subcategory": "43inch-smart-tvs-25000",
+    "gradient": "from-secondary/20 to-accent/20"
+  },
+  {
+    "title": "Best Android TVs with Dolby Atmos under ₹30,000",
+    "description": "Immersive sound and visuals on a budget.",
+    "highlight": "Cinema vibes 🎬",
+    "category": "Smart TVs",
+    "subcategory": "android-tvs-dolby-30000",
+    "gradient": "from-secondary/20 to-accent/20"
+  },
+  {
+    "title": "Best Smart TVs for PS5 gaming",
+    "description": "Low input lag TVs for smooth next-gen console gaming.",
+    "highlight": "Game mode ON 🎮",
+    "category": "Smart TVs",
+    "subcategory": "smart-tvs-ps5-gaming",
+    "gradient": "from-secondary/20 to-accent/20"
+  }
+    ]
+  },
+  "controllers": {
+    "title": "Gaming Controllers",
+    "gradient": "from-orange-500/20 to-red-500/20",
+    "items": [
+      {
+        "title": "Best Gaming Controllers 2025",
+        "description": "Pro-level controllers for competitive gaming...",
+        "highlight": "Used by esports pros 🏆",
+        "category": "gaming-controllers",
+        "gradient": "from-warning/20 to-primary/20"
+      },
+      {
+        "title": "Best Controllers for PC Gamers",
+        "description": "Precision gaming controllers that enhance your PC gaming experience.",
+        "highlight": "Level up your gameplay 🕹️",
+        "category": "pc-gaming-controllers"
+      },
+      {
+        "title": "Top Affordable Controllers under ₹2K",
+        "description": "Budget-friendly controllers that don't compromise on gaming performance.",
+        "highlight": "Affordable gaming precision 🎯",
+        "category": "budget-controllers-2k"
+      }
+    ]
+  },
+  "smartwatches": {
+    "title": "Smartwatches",
+    "gradient": "from-teal-500/20 to-blue-500/20",
+    "items": [
+      {
+    "title": "Best smartwatches with SpO2 sensor under ₹3,000",
+    "description": "Affordable watches that monitor your blood oxygen levels.",
+    "highlight": "Health first ❤️",
+    "category": "Smartwatches",
+    "subcategory": "smartwatches-spo2-3000",
+    "gradient": "from-accent/20 to-primary/20"
+  },
+  {
+    "title": "Best rugged smartwatches for outdoor sports",
+    "description": "Shockproof and waterproof smartwatches for adventure lovers.",
+    "highlight": "Built tough ⛰️",
+    "category": "Smartwatches",
+    "subcategory": "rugged-smartwatches",
+    "gradient": "from-accent/20 to-primary/20"
+  },
+  {
+    "title": "Best calling smartwatches under ₹5,000",
+    "description": "Top watches with Bluetooth calling support on a budget.",
+    "highlight": "Talk on the go 📞",
+    "category": "Smartwatches",
+    "subcategory": "calling-smartwatches-5000",
+    "gradient": "from-accent/20 to-primary/20"
+  },
+      {
+        "title": "Smartwatches Under ₹15k",
+        "description": "Health tracking meets style and functionality...",
+        "highlight": "7-day battery life included ⌚",
+        "category": "smartwatches",
+        "gradient": "from-success/20 to-accent/20"
+      },
+      {
+        "title": "Best Smartwatch for Fitness under ₹3K",
+        "description": "Track your health and fitness goals without spending a fortune.",
+        "highlight": "Your fitness companion 💪",
+        "category": "fitness-smartwatch-3k"
+      },
+      {
+        "title": "Long Battery Life Smartwatches",
+        "description": "Smartwatches that keep going when others need charging.",
+        "highlight": "Marathon battery life 🔋",
+        "category": "long-battery-smartwatch"
+      }
+    ]
+  },
+  "speakers": {
+    "title": "Speakers & Home Theater",
+    "gradient": "from-indigo-500/20 to-purple-500/20",
+    "items": [
+      {
+    "title": "Best Bluetooth speakers with 24hr+ battery life",
+    "description": "Long-lasting portable speakers for music lovers who travel light.",
+    "highlight": "Non-stop party 🔋",
+    "category": "Speakers",
+    "subcategory": "bluetooth-speakers-24hr-battery",
+    "gradient": "from-accent/20 to-primary/20"
+  },
+  {
+    "title": "Best soundbars with Dolby Atmos under ₹15,000",
+    "description": "Cinematic surround sound on a budget for your living room.",
+    "highlight": "Theater at home 🎬",
+    "category": "Home Theater",
+    "subcategory": "soundbars-dolby-atmos-15000",
+    "gradient": "from-accent/20 to-secondary/20"
+  },
+  {
+    "title": "Best waterproof Bluetooth speakers under ₹5,000",
+    "description": "Pool-party ready speakers with IP67 waterproof rating.",
+    "highlight": "Beach & pool safe 🌊",
+    "category": "Speakers",
+    "subcategory": "waterproof-bluetooth-speakers-5000",
+    "gradient": "from-primary/20 to-secondary/20"
+  }
+    ]
+  },
+  "cameras": {
+    "title": "Cameras",
+    "gradient": "from-indigo-500/20 to-purple-500/20",
+    "items": [
+      {
+        "title": "DSLR Cameras for Beginners",
+        "description": "Professional photography starts here...",
+        "highlight": "Create Instagram-worthy shots 📸",
+        "category": "dslr-cameras",
+        "gradient": "from-destructive/20 to-secondary/20"
+      }
+    ]
+  }
+}

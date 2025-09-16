@@ -1,0 +1,114 @@
+{
+  "mobiles": [
+    {
+      "question": "Which is the best phone under 10000 for gaming?",
+      "answer": "The Redmi Note series and Realme Narzo series offer the best gaming performance with powerful processors under ₹10,000."
+    },
+    {
+      "question": "Which phone has the best camera under 15000?",
+      "answer": "The Samsung Galaxy M14 and Realme 12x are popular choices with great camera quality under ₹15,000."
+    },
+    {
+      "question": "Which phone is best for battery life under 12000?",
+      "answer": "Phones like Poco M5 and Motorola G73 come with 5000mAh+ batteries that last long."
+    }
+  ],
+  "laptops": [
+    {
+      "question": "Which is the best laptop under 40000 for students?",
+      "answer": "The HP 15s and Lenovo IdeaPad Slim are great for study and basic work under ₹40,000."
+    },
+    {
+      "question": "Which laptop is best for gaming under 60000?",
+      "answer": "Acer Nitro 5 and ASUS TUF Gaming laptops are the best picks for budget gaming under ₹60,000."
+    },
+    {
+      "question": "Which laptop under 50000 is best for coding/programming?",
+      "answer": "Dell Inspiron and Lenovo ThinkBook offer good performance for developers under ₹50,000."
+    }
+  ],
+  "headsets": [
+    {
+      "question": "Which is the best wireless headset under 2000?",
+      "answer": "Boat Rockerz and Realme Buds Wireless 2 Neo are solid choices."
+    },
+    {
+      "question": "Which headset has the best noise cancellation under 5000?",
+      "answer": "Sony WH-CH720N and JBL Tune 760NC are affordable with ANC."
+    },
+    {
+      "question": "Are wired headsets better than wireless for gaming?",
+      "answer": "Yes, wired headsets generally have lower latency, making them better for gaming."
+    }
+  ],
+  "controllers": [
+    {
+      "question": "Which is the best gaming controller for PC under 3000?",
+      "answer": "The Redgear Pro Wireless and Cosmic Byte controllers are top choices."
+    },
+    {
+      "question": "Is an Xbox controller better than a PS controller for PC gaming?",
+      "answer": "Xbox controllers are widely compatible and often preferred for PC gaming."
+    },
+    {
+      "question": "Can I use mobile gaming controllers for PUBG and COD Mobile?",
+      "answer": "Yes, many Bluetooth controllers support mobile games like PUBG and COD."
+    }
+  ],
+  "smartwatches": [
+    {
+      "question": "Which is the best smartwatch under 3000?",
+      "answer": "Noise ColorFit Pulse and Fire-Boltt Ninja are reliable options."
+    },
+    {
+      "question": "Which smartwatch has the most accurate health tracking under 5000?",
+      "answer": "Amazfit Bip 3 Pro and Realme Watch 3 Pro offer accurate health metrics."
+    },
+    {
+      "question": "Do budget smartwatches have calling features?",
+      "answer": "Yes, many smartwatches under ₹4000 now include Bluetooth calling."
+    }
+  ],
+  "usedphones": [
+    {
+      "question": "Is it safe to buy used phones online?",
+      "answer": "Yes, if you buy from trusted sellers with verified listings."
+    },
+    {
+      "question": "Which brand holds the best resale value?",
+      "answer": "iPhones generally have the highest resale value compared to Android phones."
+    },
+    {
+      "question": "What should I check before buying a used phone?",
+      "answer": "Always check battery health, camera, display, and IMEI verification."
+    }
+  ],
+  "refurbishedphones": [
+    {
+      "question": "What is the difference between used and refurbished phones?",
+      "answer": "Refurbished phones are tested, repaired, and certified by sellers, unlike normal used phones."
+    },
+    {
+      "question": "Do refurbished phones come with warranty?",
+      "answer": "Yes, most certified refurbished phones come with at least 6 months warranty."
+    },
+    {
+      "question": "Are refurbished iPhones reliable?",
+      "answer": "Yes, Apple-certified refurbished iPhones are almost as good as new."
+    }
+  ],
+  "cameras": [
+    {
+      "question": "Which is the best DSLR under 40000 for beginners?",
+      "answer": "Canon EOS 1500D and Nikon D3500 are great entry-level options."
+    },
+    {
+      "question": "Which camera is best for vlogging under 60000?",
+      "answer": "Sony ZV-E10 and Canon EOS M50 Mark II are top picks for vloggers."
+    },
+    {
+      "question": "Is mirrorless better than DSLR for photography?",
+      "answer": "Yes, mirrorless cameras are lighter and often offer better autofocus."
+    }
+  ]
+}

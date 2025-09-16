@@ -45,38 +45,80 @@ import itelA70Image from "@/assets/itel-a70.jpg";
 
 // Mock data for different categories
 const productData = {
-  "phones-under-10k": {
+  "best-phones-under-15000": {
     title: "Top 5 Phones Under ₹10k – 2025 Picks",
     subtitle: "We compared 30+ budget phones to find the best 5",
+    category: "Phones",
     icon: <Smartphone className="h-6 w-6" />,
-    products: [
+    faqs: [
       {
-        id: 1,
-        name: "Redmi 12C",
-        badge: "Editor's Choice",
-        badgeVariant: "default" as const,
-        price: "₹8,999",
-        image: redmi12cImage,
-        highlights: ["MediaTek Helio G85", "50MP AI Camera", "5000mAh Battery"],
-        pros: ["Great performance for price", "Excellent camera quality", "Long battery life"],
-        cons: ["Plastic build", "No fast charging"],
-        quote: "Best budget phone with flagship features under ₹9K.",
-        rating: 4.5,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "We have read 5000+ plus reviews across all the platform found this to best in this segment",
-        fullSpecs: {
-          display: "6.71\" IPS LCD",
-          processor: "MediaTek Helio G85",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "50MP + 2MP",
-          frontCamera: "5MP",
-          battery: "5000mAh",
-          os: "MIUI 14",
-          weight: "192g"
-        }
+        question: "Which phone has the best camera under ₹15,000?",
+        answer: "Camera phones under ₹15,000 typically feature 64MP+ main sensors with additional ultra-wide and macro lenses for versatile photography."
       },
+      {
+        question: "Do these phones support night mode photography?",
+        answer: "Yes, most camera-focused phones under ₹15,000 include night mode or low-light photography features for better shots in dark conditions."
+      },
+      {
+        question: "Can I record 4K videos with these phones?",
+        answer: "Many phones under ₹15,000 support 4K video recording, though some may be limited to 1080p depending on the specific model and processor."
+      },
+      {
+        question: "Are the selfie cameras good on these phones?",
+        answer: "Yes, camera phones under ₹15,000 typically feature high-resolution front cameras (16MP+) with beauty modes and portrait features."
+      },
+      {
+        question: "Do they have optical image stabilization (OIS)?",
+        answer: "OIS is rare in phones under ₹15,000, but many offer electronic image stabilization (EIS) for stable video recording."
+      }
+    ],
+    products: [
+        {
+          id: 1,
+          name: "Redmi 12C",
+          badge: "Editor's Choice",
+          badgeVariant: "default" as const,
+          price: "₹8,999",
+          image: redmi12cImage,
+          highlights: ["MediaTek Helio G85", "50MP AI Camera", "5000mAh Battery"],
+          pros: ["Great performance for price", "Excellent camera quality", "Long battery life"],
+          cons: ["Plastic build", "No fast charging"],
+          quote: "Best budget phone with flagship features under ₹9K.",
+          rating: 4.5,
+          amazonLink: "#",
+          flipkartLink: "#",
+          whyEditorChoice: "We have read 5000+ plus reviews across all the platform found this to best in this segment",
+          fullSpecs: {
+            display: "6.71\" IPS LCD",
+            processor: "MediaTek Helio G85",
+            ram: "4GB",
+            storage: "64GB",
+            camera: "50MP + 2MP",
+            frontCamera: "5MP",
+            battery: "5000mAh",
+            os: "MIUI 14",
+            weight: "192g"
+          },
+        comparePrice: {
+        id: "Redmi 12C",
+        name: "Redmi 12C",
+        image: "/placeholder.svg",
+        specs: {
+          camera: "50MP + 8MP + 2MP",
+          ram: "6GB",
+          storage: "128GB",
+          battery: "5000mAh",
+          display: "6.67\" AMOLED",
+          processor: "Snapdragon 685"
+        },
+        prices: {
+          amazon: { price: 8999, link: "#", available: true },
+          flipkart: { price: 9199, link: "#", available: true },
+          reliance: { price: 9299, link: "#", available: false },
+          croma: { price: 9499, link: "#", available: true }
+        }
+      }
+        },
       {
         id: 2,
         name: "Realme C55",
@@ -326,85 +368,16 @@ const productData = {
 };
 
 const ProductLanding = () => {
-  const { category } = useParams<{ category: string }>();
-  const data = productData[category as keyof typeof productData];
+  const { url } = useParams<{ url: string }>();
+  const data = productData[url as keyof typeof productData];
   const [showNext5, setShowNext5] = useState(false);
   const [showKnowWhy, setShowKnowWhy] = useState<{ [key: number]: boolean }>({});
   const [showComparisonTable, setShowComparisonTable] = useState(false);
   const [showNext5InComparison, setShowNext5InComparison] = useState(false);
 
-  // FAQ data for different categories
-  const getFAQData = (category: string | undefined) => {
-    const categoryFAQs: { [key: string]: Array<{ question: string; answer: string }> } = {
-      "phones-under-10k": [
-        {
-          question: "Which is the best phone under ₹10,000 for gaming?",
-          answer: "The Poco C50 stands out as the best gaming phone under ₹10,000 with its MediaTek Helio A22 processor optimized for gaming performance. It offers decent gaming experience for popular mobile games at budget-friendly price."
-        },
-        {
-          question: "Which is the best camera phone under ₹10,000?",
-          answer: "The Redmi 12C offers the best camera experience under ₹10,000 with its 50MP AI camera system. It captures detailed photos in good lighting conditions and has various AI-enhanced photography modes."
-        },
-        {
-          question: "Which brand phone is best under ₹10,000?",
-          answer: "Xiaomi (Redmi) offers the best overall value under ₹10,000 with phones like Redmi 12C. Samsung Galaxy M04 is also reliable for those preferring Samsung's quality and software experience."
-        },
-        {
-          question: "Can I get a 5G phone under ₹10,000?",
-          answer: "Currently, true 5G phones under ₹10,000 are rare and often compromise on other features. Most phones in this segment offer 4G LTE which is sufficient for current network infrastructure in most areas."
-        },
-        {
-          question: "Are phones under ₹10,000 good for students?",
-          answer: "Yes, phones under ₹10,000 are excellent for students. They offer essential features like good battery life, decent cameras for notes/photos, and sufficient performance for social media, online classes, and basic apps."
-        }
-      ],
-      "gaming-phones-under-20k": [
-        {
-          question: "Which is the best gaming phone under ₹20,000?",
-          answer: "Gaming phones under ₹20,000 typically feature high-refresh displays, powerful processors, and good cooling systems for extended gaming sessions."
-        },
-        {
-          question: "Do gaming phones under ₹20,000 support 90Hz or 120Hz displays?",
-          answer: "Yes, many gaming phones in this price range support 90Hz or 120Hz displays for smoother gameplay and better visual experience."
-        },
-        {
-          question: "Which processor is best for gaming under ₹20,000?",
-          answer: "MediaTek Dimensity and Snapdragon 7-series processors offer excellent gaming performance in this price segment."
-        },
-        {
-          question: "Do these phones have good cooling systems?",
-          answer: "Most gaming phones under ₹20,000 feature basic cooling systems or heat dissipation designs to manage thermal performance during gaming."
-        },
-        {
-          question: "Can I play PUBG and COD Mobile smoothly?",
-          answer: "Yes, phones under ₹20,000 can run popular games like PUBG Mobile and COD Mobile at medium to high settings smoothly."
-        }
-      ],
-      "camera-phones-under-15k": [
-        {
-          question: "Which phone has the best camera under ₹15,000?",
-          answer: "Camera phones under ₹15,000 typically feature 64MP+ main sensors with additional ultra-wide and macro lenses for versatile photography."
-        },
-        {
-          question: "Do these phones support night mode photography?",
-          answer: "Yes, most camera-focused phones under ₹15,000 include night mode or low-light photography features for better shots in dark conditions."
-        },
-        {
-          question: "Can I record 4K videos with these phones?",
-          answer: "Many phones under ₹15,000 support 4K video recording, though some may be limited to 1080p depending on the specific model and processor."
-        },
-        {
-          question: "Are the selfie cameras good on these phones?",
-          answer: "Yes, camera phones under ₹15,000 typically feature high-resolution front cameras (16MP+) with beauty modes and portrait features."
-        },
-        {
-          question: "Do they have optical image stabilization (OIS)?",
-          answer: "OIS is rare in phones under ₹15,000, but many offer electronic image stabilization (EIS) for stable video recording."
-        }
-      ]
-    };
-
-    return categoryFAQs[category || "phones-under-10k"] || categoryFAQs["phones-under-10k"];
+  // Get FAQs from product data
+  const getFAQs = () => {
+    return data?.faqs || [];
   };
 
   const toggleKnowWhy = (productId: number) => {
@@ -424,42 +397,42 @@ const ProductLanding = () => {
       title: "Best Gaming Phones",
       description: "High-performance phones for mobile gaming",
       highlight: "120Hz Display",
-      category: "gaming-phones-under-20k",
+      url: "best-gaming-phones-under-20000",
       gradient: "from-purple-600 via-blue-600 to-cyan-500"
     },
     {
       title: "Best Camera Phones",
       description: "Photography-focused smartphones",
       highlight: "64MP+ Camera",
-      category: "camera-phones-under-15k",
+      url: "best-camera-phones-under-15000",
       gradient: "from-emerald-600 via-teal-600 to-cyan-500"
     },
     {
       title: "5G Phones Under ₹15K",
       description: "Future-ready connectivity",
       highlight: "5G Ready",
-      category: "5g-phones-under-15k",
+      url: "best-5g-phones-under-15000",
       gradient: "from-amber-600 via-orange-600 to-red-500"
     },
     {
       title: "Long Battery Phones",
       description: "All-day battery life champions",
       highlight: "5000mAh+",
-      category: "long-battery-phones",
+      url: "best-battery-phones",
       gradient: "from-green-600 via-emerald-600 to-teal-500"
     },
     {
       title: "Fast Charging Phones",
       description: "Quick charging technology",
       highlight: "33W+ Charging",
-      category: "fast-charging-phones",
+      url: "best-fast-charging-phones",
       gradient: "from-blue-600 via-indigo-600 to-purple-500"
     },
     {
       title: "Lightweight Phones",
       description: "Comfortable and portable designs",
       highlight: "Under 180g",
-      category: "lightweight-phones",
+      url: "best-lightweight-phones",
       gradient: "from-pink-600 via-rose-600 to-red-500"
     }
   ];
@@ -660,7 +633,7 @@ const ProductLanding = () => {
                     </div>
                     <div className="mt-3 flex flex-col sm:flex-row gap-3">
                       <Button variant="secondary" className="flex-1" asChild>
-                        <Link to={`/compare?category=${category}&from=product-landing`}>
+                        <Link to={`/compare?url=${url}&from=product-landing`}>
                           Compare Prices
                         </Link>
                       </Button>
@@ -872,7 +845,7 @@ const ProductLanding = () => {
         
         <div className="max-w-4xl mx-auto">
           <Accordion type="single" collapsible className="space-y-4">
-            {getFAQData(category).map((faq, index) => (
+            {getFAQs().map((faq, index) => (
               <AccordionItem key={index} value={`item-${index}`} className="border border-border rounded-lg bg-gradient-card px-6">
                 <AccordionTrigger className="text-left text-lg font-semibold text-foreground hover:text-primary hover:no-underline py-6">
                   {faq.question}
@@ -892,7 +865,7 @@ const ProductLanding = () => {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "FAQPage",
-              "mainEntity": getFAQData(category).map((faq) => ({
+              "mainEntity": getFAQs().map((faq) => ({
                 "@type": "Question",
                 "name": faq.question,
                 "acceptedAnswer": {
@@ -919,12 +892,12 @@ const ProductLanding = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {relatedCategories.map((categoryItem, index) => (
-              <Link to={`/products/${categoryItem.category}`} key={index}>
+              <Link to={`/products/${categoryItem.url}`} key={index}>
                 <CategoryCard
                   title={categoryItem.title}
                   description={categoryItem.description}
                   highlight={categoryItem.highlight}
-                  category={categoryItem.category}
+                  url={categoryItem.url}
                   gradient={categoryItem.gradient}
                 />
               </Link>

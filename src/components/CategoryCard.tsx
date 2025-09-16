@@ -8,7 +8,7 @@ interface CategoryCardProps {
   title: string;
   description: string;
   highlight: string;
-  category: string;
+  url: string;
   icon?: React.ReactNode;
   gradient?: string;
 }
@@ -17,7 +17,7 @@ const CategoryCard = ({
   title, 
   description, 
   highlight, 
-  category,
+  url,
   icon,
   gradient = "from-primary/20 to-accent/20"
 }: CategoryCardProps) => {
@@ -64,7 +64,7 @@ const CategoryCard = ({
           className="w-full group-hover:shadow-button"
           asChild
         >
-          <Link to={`/products/${category}`}>
+          <Link to={`/products/${url}`}>
             View Top 5
             <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-smooth" />
           </Link>

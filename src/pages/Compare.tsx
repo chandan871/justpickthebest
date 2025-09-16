@@ -13,7 +13,7 @@ import Footer from "@/components/Footer";
 
 // Mock data for demonstration - in real app this would come from API/database
 const mockProducts = {
-  "phones-under-10k": [
+  "best-phones-under-15000": [
     {
       id: "redmi-note-13",
       name: "Redmi Note 13",
@@ -75,7 +75,7 @@ const mockProducts = {
 };
 
 const allProducts = [
-  ...mockProducts["phones-under-10k"],
+  ...mockProducts["best-phones-under-15000"],
   // Add more products from other categories
 ];
 
@@ -96,14 +96,14 @@ export default function Compare() {
   
   // Check if user came from product landing page
   const fromProductLanding = searchParams.get("from") === "product-landing";
-  const sourceCategory = searchParams.get("category");
+  const sourceUrl = searchParams.get("url");
 
   useEffect(() => {
-    // Pre-fill products based on category
-    const category = searchParams.get("category");
-    if (category && mockProducts[category as keyof typeof mockProducts]) {
-      const categoryProducts = mockProducts[category as keyof typeof mockProducts];
-      setSelectedProducts(categoryProducts.slice(0, 3));
+    // Pre-fill products based on url
+    const url = searchParams.get("url");
+    if (url && mockProducts[url as keyof typeof mockProducts]) {
+      const urlProducts = mockProducts[url as keyof typeof mockProducts];
+      setSelectedProducts(urlProducts.slice(0, 3));
     }
   }, [searchParams]);
 
@@ -142,8 +142,8 @@ export default function Compare() {
     );
   };
 
-  const category = searchParams.get("category");
-  const categoryTitle = category ? category.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase()) : "";
+  const url = searchParams.get("url");
+  const pageTitle = url ? url.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase()) : "";
 
   return (
     <div className="min-h-screen bg-background">
@@ -153,13 +153,13 @@ export default function Compare() {
         {/* Header */}
         <div className="mb-8">
           {/* Back Navigation */}
-          {fromProductLanding && sourceCategory ? (
+          {fromProductLanding && sourceUrl ? (
             <Link 
-              to={`/products/${sourceCategory}`} 
+              to={`/products/${sourceUrl}`} 
               className="inline-flex items-center text-primary hover:text-primary-glow mb-6 transition-colors duration-300"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to {sourceCategory.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase())}
+              Back to {sourceUrl.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase())}
             </Link>
           ) : (
             <Link 
@@ -173,7 +173,7 @@ export default function Compare() {
           
           <div className="text-center">
             <h1 className="text-4xl font-bold mb-4">
-              {categoryTitle ? `Compare ${categoryTitle}` : "Compare Products"}
+              {pageTitle ? `Compare ${pageTitle}` : "Compare Products"}
             </h1>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Compare specifications, prices, and find the best deals across multiple stores. 
@@ -395,9 +395,9 @@ export default function Compare() {
               <p className="text-muted-foreground mb-6 max-w-md mx-auto">
                 Search and add products above to begin comparing specifications and prices across multiple stores.
               </p>
-              {category && (
+              {url && (
                 <p className="text-sm text-muted-foreground">
-                  Products from "{categoryTitle}" will be auto-loaded shortly.
+                  Products from "{pageTitle}" will be auto-loaded shortly.
                 </p>
               )}
             </CardContent>
