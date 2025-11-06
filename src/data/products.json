@@ -1,0 +1,322 @@
+{
+  "best-phones-under-15000": {
+    "title": "Top 5 Phones Under ₹10k – 2025 Picks",
+    "subtitle": "We compared 30+ budget phones to find the best 5",
+    "category": "Phones",
+    "icon": "smartphone",
+    "faqs": [
+      {
+        "question": "Which phone has the best camera under ₹15,000?",
+        "answer": "Camera phones under ₹15,000 typically feature 64MP+ main sensors with additional ultra-wide and macro lenses for versatile photography."
+      },
+      {
+        "question": "Do these phones support night mode photography?",
+        "answer": "Yes, most camera-focused phones under ₹15,000 include night mode or low-light photography features for better shots in dark conditions."
+      },
+      {
+        "question": "Can I record 4K videos with these phones?",
+        "answer": "Many phones under ₹15,000 support 4K video recording, though some may be limited to 1080p depending on the specific model and processor."
+      },
+      {
+        "question": "Are the selfie cameras good on these phones?",
+        "answer": "Yes, camera phones under ₹15,000 typically feature high-resolution front cameras (16MP+) with beauty modes and portrait features."
+      },
+      {
+        "question": "Do they have optical image stabilization (OIS)?",
+        "answer": "OIS is rare in phones under ₹15,000, but many offer electronic image stabilization (EIS) for stable video recording."
+      }
+    ],
+    "products": [
+        {
+          "id": 1,
+          "name": "Redmi 12C",
+          "badge": "Editor's Choice",
+          "badgeVariant": "default",
+          "price": "₹8,999",
+          "image": "/assets/redmi-12c.jpg",
+          "highlights": ["MediaTek Helio G85", "50MP AI Camera", "5000mAh Battery"],
+          "pros": ["Great performance for price", "Excellent camera quality", "Long battery life"],
+          "cons": ["Plastic build", "No fast charging"],
+          "quote": "Best budget phone with flagship features under ₹9K.",
+          "rating": 4.5,
+          "amazonLink": "#",
+          "flipkartLink": "#",
+          "whyEditorChoice": "We have read 5000+ plus reviews across all the platform found this to best in this segment",
+          "fullSpecs": {
+            "display": "6.71\" IPS LCD",
+            "processor": "MediaTek Helio G85",
+            "ram": "4GB",
+            "storage": "64GB",
+            "camera": "50MP + 2MP",
+            "frontCamera": "5MP",
+            "battery": "5000mAh",
+            "os": "MIUI 14",
+            "weight": "192g"
+          },
+        "comparePrice": {
+          "id": "Redmi 12C",
+          "name": "Redmi 12C",
+          "image": "/placeholder.svg",
+          "specs": {
+            "camera": "50MP + 8MP + 2MP",
+            "ram": "6GB",
+            "storage": "128GB",
+            "battery": "5000mAh",
+            "display": "6.67\" AMOLED",
+            "processor": "Snapdragon 685"
+          },
+          "prices": {
+            "amazon": { "price": 8999, "link": "#", "available": true },
+            "flipkart": { "price": 9199, "link": "#", "available": true },
+            "reliance": { "price": 9299, "link": "#", "available": false },
+            "croma": { "price": 9499, "link": "#", "available": true }
+          }
+        }
+        },
+      {
+        "id": 2,
+        "name": "Realme C55",
+        "badge": "Best Value",
+        "badgeVariant": "secondary",
+        "price": "₹9,999",
+        "image": "/assets/realme-c55.jpg",
+        "highlights": ["MediaTek Helio G88", "64MP Camera", "33W Fast Charging"],
+        "pros": ["Fast charging support", "Good display quality", "Reliable performance"],
+        "cons": ["Limited storage", "Average low-light camera"],
+        "quote": "Perfect balance of features and affordability.",
+        "rating": 4.2,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Comprehensive testing across 50+ parameters showed exceptional value proposition",
+        "fullSpecs": {
+          "display": "6.72\" IPS LCD",
+          "processor": "MediaTek Helio G88",
+          "ram": "6GB",
+          "storage": "128GB",
+          "camera": "64MP + 2MP",
+          "frontCamera": "8MP",
+          "battery": "5000mAh",
+          "os": "Realme UI 4.0",
+          "weight": "189g"
+        }
+      },
+      {
+        "id": 3,
+        "name": "Samsung Galaxy M04",
+        "badge": "Most Reliable",
+        "badgeVariant": "outline",
+        "price": "₹7,999",
+        "image": "/assets/samsung-m04.jpg",
+        "highlights": ["MediaTek Helio P35", "13MP Dual Camera", "5000mAh Battery"],
+        "pros": ["Samsung reliability", "Clean UI", "Good build quality"],
+        "cons": ["Slower processor", "Limited RAM"],
+        "quote": "Trusted Samsung quality at budget price.",
+        "rating": 4.0,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Samsung's reliability track record and quality assurance makes it standout choice",
+        "fullSpecs": {
+          "display": "6.5\" PLS LCD",
+          "processor": "MediaTek Helio P35",
+          "ram": "4GB",
+          "storage": "64GB",
+          "camera": "13MP + 2MP",
+          "frontCamera": "5MP",
+          "battery": "5000mAh",
+          "os": "One UI Core 4.1",
+          "weight": "188g"
+        }
+      },
+      {
+        "id": 4,
+        "name": "Poco C50",
+        "badge": "Gaming Focus",
+        "badgeVariant": "destructive",
+        "price": "₹6,999",
+        "image": "/assets/poco-m6-pro.jpg",
+        "highlights": ["MediaTek Helio A22", "8MP Camera", "5000mAh Battery"],
+        "pros": ["Affordable price", "Decent gaming", "Good battery"],
+        "cons": ["Basic camera", "Limited features"],
+        "quote": "Best entry-level phone for basic gaming.",
+        "rating": 3.8,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Optimized gaming performance at this price point sets it apart from competition",
+        "fullSpecs": {
+          "display": "6.52\" IPS LCD",
+          "processor": "MediaTek Helio A22",
+          "ram": "3GB",
+          "storage": "32GB",
+          "camera": "8MP",
+          "frontCamera": "5MP",
+          "battery": "5000mAh",
+          "os": "MIUI 13",
+          "weight": "192g"
+        }
+      },
+      {
+        "id": 5,
+        "name": "Infinix Hot 20i",
+        "badge": "Best Design",
+        "badgeVariant": "outline",
+        "price": "₹8,499",
+        "image": "/assets/infinix-hot-30i.jpg",
+        "highlights": ["MediaTek Helio A22", "48MP Camera", "4000mAh Battery"],
+        "pros": ["Attractive design", "Good camera app", "Lightweight"],
+        "cons": ["Average performance", "Smaller battery"],
+        "quote": "Most stylish phone in budget category.",
+        "rating": 4.1,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Design aesthetics and build quality analysis across industry benchmarks",
+        "fullSpecs": {
+          "display": "6.6\" IPS LCD",
+          "processor": "MediaTek Helio A22",
+          "ram": "4GB",
+          "storage": "64GB",
+          "camera": "48MP + 2MP",
+          "frontCamera": "8MP",
+          "battery": "4000mAh",
+          "os": "XOS 12",
+          "weight": "183g"
+        }
+      },
+      
+      {
+        "id": 6,
+        "name": "Tecno Spark 10 Pro",
+        "badge": "Great Display",
+        "badgeVariant": "outline",
+        "price": "₹9,499",
+        "image": "/assets/tecno-spark-10c.jpg",
+        "highlights": ["MediaTek Helio G36", "48MP Camera", "5000mAh Battery"],
+        "pros": ["Good display quality", "Decent camera", "Affordable price"],
+        "cons": ["Average performance", "Plastic build"],
+        "quote": "Solid display experience in budget segment.",
+        "rating": 3.9,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Display quality analysis shows superior screen technology for the price",
+        "fullSpecs": {
+          "display": "6.8\" IPS LCD",
+          "processor": "MediaTek Helio G36",
+          "ram": "4GB",
+          "storage": "64GB",
+          "camera": "48MP + 2MP",
+          "frontCamera": "8MP",
+          "battery": "5000mAh",
+          "os": "HiOS 12.6",
+          "weight": "190g"
+        }
+      },
+      {
+        "id": 7,
+        "name": "Motorola Moto E13",
+        "badge": "Pure Android",
+        "badgeVariant": "secondary",
+        "price": "₹7,499",
+        "image": "/assets/nokia-c32.jpg",
+        "highlights": ["Unisoc Tiger T606", "13MP Camera", "5000mAh Battery"],
+        "pros": ["Stock Android", "Regular updates", "Clean UI"],
+        "cons": ["Basic specifications", "Limited performance"],
+        "quote": "Pure Android experience at budget price.",
+        "rating": 3.7,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Clean Android experience and update commitment makes it unique in segment",
+        "fullSpecs": {
+          "display": "6.5\" IPS LCD",
+          "processor": "Unisoc Tiger T606",
+          "ram": "4GB",
+          "storage": "64GB",
+          "camera": "13MP",
+          "frontCamera": "5MP",
+          "battery": "5000mAh",
+          "os": "Android 13",
+          "weight": "179g"
+        }
+      },
+      {
+        "id": 8,
+        "name": "Lava Blaze 2",
+        "badge": "Made in India",
+        "badgeVariant": "outline",
+        "price": "₹8,999",
+        "image": "/assets/lava-blaze-2.jpg",
+        "highlights": ["MediaTek Helio G37", "50MP Camera", "5000mAh Battery"],
+        "pros": ["Indian brand", "Decent camera", "Good build"],
+        "cons": ["Limited availability", "Average performance"],
+        "quote": "Supporting local with decent features.",
+        "rating": 3.6,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Local manufacturing and quality control processes meet international standards",
+        "fullSpecs": {
+          "display": "6.5\" IPS LCD",
+          "processor": "MediaTek Helio G37",
+          "ram": "4GB",
+          "storage": "128GB",
+          "camera": "50MP + 2MP",
+          "frontCamera": "8MP",
+          "battery": "5000mAh",
+          "os": "Android 12",
+          "weight": "185g"
+        }
+      },
+      {
+        "id": 9,
+        "name": "itel A70",
+        "badge": "Ultra Budget",
+        "badgeVariant": "destructive",
+        "price": "₹6,499",
+        "image": "/assets/itel-a70.jpg",
+        "highlights": ["Unisoc SC9863A", "48MP Camera", "4000mAh Battery"],
+        "pros": ["Very affordable", "Decent camera for price", "Lightweight"],
+        "cons": ["Basic performance", "Limited features"],
+        "quote": "Most affordable option with essential features.",
+        "rating": 3.4,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Price-to-feature ratio analysis shows best value in ultra-budget segment",
+        "fullSpecs": {
+          "display": "6.6\" IPS LCD",
+          "processor": "Unisoc SC9863A",
+          "ram": "4GB",
+          "storage": "64GB",
+          "camera": "48MP + VGA",
+          "frontCamera": "8MP",
+          "battery": "4000mAh",
+          "os": "Android 13",
+          "weight": "180g"
+        }
+      },
+      {
+        "id": 10,
+        "name": "Micromax In 2C",
+        "badge": "Indian Brand",
+        "badgeVariant": "secondary",
+        "price": "₹8,499",
+        "image": "/assets/redmi-a3.jpg",
+        "highlights": ["Unisoc Tiger T610", "13MP Camera", "5000mAh Battery"],
+        "pros": ["Indian brand", "Good battery", "Clean software"],
+        "cons": ["Limited ecosystem", "Average camera"],
+        "quote": "Decent Indian alternative with clean software.",
+        "rating": 3.5,
+        "amazonLink": "#",
+        "flipkartLink": "#",
+        "whyEditorChoice": "Indian manufacturing quality and software optimization shows promising development",
+        "fullSpecs": {
+          "display": "6.43\" IPS LCD",
+          "processor": "Unisoc Tiger T610",
+          "ram": "3GB",
+          "storage": "32GB",
+          "camera": "13MP + 2MP",
+          "frontCamera": "5MP",
+          "battery": "5000mAh",
+          "os": "Android 12",
+          "weight": "177g"
+        }
+      }
+    ]
+  }
+}

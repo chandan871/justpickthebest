@@ -8,7 +8,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useParams, Link } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { 
   ArrowLeft, 
   Award, 
@@ -26,354 +26,121 @@ import {
   EyeOff,
   ShoppingCart
 } from "lucide-react";
+
 import Navbar from "@/components/Navbar";
 import CategoryCard from "@/components/CategoryCard";
 import Footer from "@/components/Footer";
 
-// Import product images
-import redmi12cImage from "@/assets/redmi-12c.jpg";
-import realmeC55Image from "@/assets/realme-c55.jpg";
-import samsungM04Image from "@/assets/samsung-m04.jpg";
-import tecnoSpark10cImage from "@/assets/tecno-spark-10c.jpg";
-import infinixHot30iImage from "@/assets/infinix-hot-30i.jpg";
-import pocoM6ProImage from "@/assets/poco-m6-pro.jpg";
-import nokiaC32Image from "@/assets/nokia-c32.jpg";
-import redmiA3Image from "@/assets/redmi-a3.jpg";
-import lavaBlaze2Image from "@/assets/lava-blaze-2.jpg";
-import itelA70Image from "@/assets/itel-a70.jpg";
-
-
-// Mock data for different categories
-const productData = {
-  "best-phones-under-15000": {
-    title: "Top 5 Phones Under ₹10k – 2025 Picks",
-    subtitle: "We compared 30+ budget phones to find the best 5",
-    category: "Phones",
-    icon: <Smartphone className="h-6 w-6" />,
-    faqs: [
-      {
-        question: "Which phone has the best camera under ₹15,000?",
-        answer: "Camera phones under ₹15,000 typically feature 64MP+ main sensors with additional ultra-wide and macro lenses for versatile photography."
-      },
-      {
-        question: "Do these phones support night mode photography?",
-        answer: "Yes, most camera-focused phones under ₹15,000 include night mode or low-light photography features for better shots in dark conditions."
-      },
-      {
-        question: "Can I record 4K videos with these phones?",
-        answer: "Many phones under ₹15,000 support 4K video recording, though some may be limited to 1080p depending on the specific model and processor."
-      },
-      {
-        question: "Are the selfie cameras good on these phones?",
-        answer: "Yes, camera phones under ₹15,000 typically feature high-resolution front cameras (16MP+) with beauty modes and portrait features."
-      },
-      {
-        question: "Do they have optical image stabilization (OIS)?",
-        answer: "OIS is rare in phones under ₹15,000, but many offer electronic image stabilization (EIS) for stable video recording."
-      }
-    ],
-    products: [
-        {
-          id: 1,
-          name: "Redmi 12C",
-          badge: "Editor's Choice",
-          badgeVariant: "default" as const,
-          price: "₹8,999",
-          image: redmi12cImage,
-          highlights: ["MediaTek Helio G85", "50MP AI Camera", "5000mAh Battery"],
-          pros: ["Great performance for price", "Excellent camera quality", "Long battery life"],
-          cons: ["Plastic build", "No fast charging"],
-          quote: "Best budget phone with flagship features under ₹9K.",
-          rating: 4.5,
-          amazonLink: "#",
-          flipkartLink: "#",
-          whyEditorChoice: "We have read 5000+ plus reviews across all the platform found this to best in this segment",
-          fullSpecs: {
-            display: "6.71\" IPS LCD",
-            processor: "MediaTek Helio G85",
-            ram: "4GB",
-            storage: "64GB",
-            camera: "50MP + 2MP",
-            frontCamera: "5MP",
-            battery: "5000mAh",
-            os: "MIUI 14",
-            weight: "192g"
-          },
-        comparePrice: {
-        id: "Redmi 12C",
-        name: "Redmi 12C",
-        image: "/placeholder.svg",
-        specs: {
-          camera: "50MP + 8MP + 2MP",
-          ram: "6GB",
-          storage: "128GB",
-          battery: "5000mAh",
-          display: "6.67\" AMOLED",
-          processor: "Snapdragon 685"
-        },
-        prices: {
-          amazon: { price: 8999, link: "#", available: true },
-          flipkart: { price: 9199, link: "#", available: true },
-          reliance: { price: 9299, link: "#", available: false },
-          croma: { price: 9499, link: "#", available: true }
-        }
-      }
-        },
-      {
-        id: 2,
-        name: "Realme C55",
-        badge: "Best Value",
-        badgeVariant: "secondary" as const,
-        price: "₹9,999",
-        image: realmeC55Image,
-        highlights: ["MediaTek Helio G88", "64MP Camera", "33W Fast Charging"],
-        pros: ["Fast charging support", "Good display quality", "Reliable performance"],
-        cons: ["Limited storage", "Average low-light camera"],
-        quote: "Perfect balance of features and affordability.",
-        rating: 4.2,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Comprehensive testing across 50+ parameters showed exceptional value proposition",
-        fullSpecs: {
-          display: "6.72\" IPS LCD",
-          processor: "MediaTek Helio G88",
-          ram: "6GB",
-          storage: "128GB",
-          camera: "64MP + 2MP",
-          frontCamera: "8MP",
-          battery: "5000mAh",
-          os: "Realme UI 4.0",
-          weight: "189g"
-        }
-      },
-      {
-        id: 3,
-        name: "Samsung Galaxy M04",
-        badge: "Most Reliable",
-        badgeVariant: "outline" as const,
-        price: "₹7,999",
-        image: samsungM04Image,
-        highlights: ["MediaTek Helio P35", "13MP Dual Camera", "5000mAh Battery"],
-        pros: ["Samsung reliability", "Clean UI", "Good build quality"],
-        cons: ["Slower processor", "Limited RAM"],
-        quote: "Trusted Samsung quality at budget price.",
-        rating: 4.0,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Samsung's reliability track record and quality assurance makes it standout choice",
-        fullSpecs: {
-          display: "6.5\" PLS LCD",
-          processor: "MediaTek Helio P35",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "13MP + 2MP",
-          frontCamera: "5MP",
-          battery: "5000mAh",
-          os: "One UI Core 4.1",
-          weight: "188g"
-        }
-      },
-      {
-        id: 4,
-        name: "Poco C50",
-        badge: "Gaming Focus",
-        badgeVariant: "destructive" as const,
-        price: "₹6,999",
-        image: pocoM6ProImage,
-        highlights: ["MediaTek Helio A22", "8MP Camera", "5000mAh Battery"],
-        pros: ["Affordable price", "Decent gaming", "Good battery"],
-        cons: ["Basic camera", "Limited features"],
-        quote: "Best entry-level phone for basic gaming.",
-        rating: 3.8,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Optimized gaming performance at this price point sets it apart from competition",
-        fullSpecs: {
-          display: "6.52\" IPS LCD",
-          processor: "MediaTek Helio A22",
-          ram: "3GB",
-          storage: "32GB",
-          camera: "8MP",
-          frontCamera: "5MP",
-          battery: "5000mAh",
-          os: "MIUI 13",
-          weight: "192g"
-        }
-      },
-      {
-        id: 5,
-        name: "Infinix Hot 20i",
-        badge: "Best Design",
-        badgeVariant: "outline" as const,
-        price: "₹8,499",
-        image: infinixHot30iImage,
-        highlights: ["MediaTek Helio A22", "48MP Camera", "4000mAh Battery"],
-        pros: ["Attractive design", "Good camera app", "Lightweight"],
-        cons: ["Average performance", "Smaller battery"],
-        quote: "Most stylish phone in budget category.",
-        rating: 4.1,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Design aesthetics and build quality analysis across industry benchmarks",
-        fullSpecs: {
-          display: "6.6\" IPS LCD",
-          processor: "MediaTek Helio A22",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "48MP + 2MP",
-          frontCamera: "8MP",
-          battery: "4000mAh",
-          os: "XOS 12",
-          weight: "183g"
-        }
-      },
-      // Next 5 products (ranked 6-10)
-      {
-        id: 6,
-        name: "Tecno Spark 10 Pro",
-        badge: "Great Display",
-        badgeVariant: "outline" as const,
-        price: "₹9,499",
-        image: tecnoSpark10cImage,
-        highlights: ["MediaTek Helio G36", "48MP Camera", "5000mAh Battery"],
-        pros: ["Good display quality", "Decent camera", "Affordable price"],
-        cons: ["Average performance", "Plastic build"],
-        quote: "Solid display experience in budget segment.",
-        rating: 3.9,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Display quality analysis shows superior screen technology for the price",
-        fullSpecs: {
-          display: "6.8\" IPS LCD",
-          processor: "MediaTek Helio G36",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "48MP + 2MP",
-          frontCamera: "8MP",
-          battery: "5000mAh",
-          os: "HiOS 12.6",
-          weight: "190g"
-        }
-      },
-      {
-        id: 7,
-        name: "Motorola Moto E13",
-        badge: "Pure Android",
-        badgeVariant: "secondary" as const,
-        price: "₹7,499",
-        image: nokiaC32Image,
-        highlights: ["Unisoc Tiger T606", "13MP Camera", "5000mAh Battery"],
-        pros: ["Stock Android", "Regular updates", "Clean UI"],
-        cons: ["Basic specifications", "Limited performance"],
-        quote: "Pure Android experience at budget price.",
-        rating: 3.7,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Clean Android experience and update commitment makes it unique in segment",
-        fullSpecs: {
-          display: "6.5\" IPS LCD",
-          processor: "Unisoc Tiger T606",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "13MP",
-          frontCamera: "5MP",
-          battery: "5000mAh",
-          os: "Android 13",
-          weight: "179g"
-        }
-      },
-      {
-        id: 8,
-        name: "Lava Blaze 2",
-        badge: "Made in India",
-        badgeVariant: "outline" as const,
-        price: "₹8,999",
-        image: lavaBlaze2Image,
-        highlights: ["MediaTek Helio G37", "50MP Camera", "5000mAh Battery"],
-        pros: ["Indian brand", "Decent camera", "Good build"],
-        cons: ["Limited availability", "Average performance"],
-        quote: "Supporting local with decent features.",
-        rating: 3.6,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Local manufacturing and quality control processes meet international standards",
-        fullSpecs: {
-          display: "6.5\" IPS LCD",
-          processor: "MediaTek Helio G37",
-          ram: "4GB",
-          storage: "128GB",
-          camera: "50MP + 2MP",
-          frontCamera: "8MP",
-          battery: "5000mAh",
-          os: "Android 12",
-          weight: "185g"
-        }
-      },
-      {
-        id: 9,
-        name: "itel A70",
-        badge: "Ultra Budget",
-        badgeVariant: "destructive" as const,
-        price: "₹6,499",
-        image: itelA70Image,
-        highlights: ["Unisoc SC9863A", "48MP Camera", "4000mAh Battery"],
-        pros: ["Very affordable", "Decent camera for price", "Lightweight"],
-        cons: ["Basic performance", "Limited features"],
-        quote: "Most affordable option with essential features.",
-        rating: 3.4,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Price-to-feature ratio analysis shows best value in ultra-budget segment",
-        fullSpecs: {
-          display: "6.6\" IPS LCD",
-          processor: "Unisoc SC9863A",
-          ram: "4GB",
-          storage: "64GB",
-          camera: "48MP + VGA",
-          frontCamera: "8MP",
-          battery: "4000mAh",
-          os: "Android 13",
-          weight: "180g"
-        }
-      },
-      {
-        id: 10,
-        name: "Micromax In 2C",
-        badge: "Indian Brand",
-        badgeVariant: "secondary" as const,
-        price: "₹8,499",
-        image: redmiA3Image,
-        highlights: ["Unisoc Tiger T610", "13MP Camera", "5000mAh Battery"],
-        pros: ["Indian brand", "Good battery", "Clean software"],
-        cons: ["Limited ecosystem", "Average camera"],
-        quote: "Decent Indian alternative with clean software.",
-        rating: 3.5,
-        amazonLink: "#",
-        flipkartLink: "#",
-        whyEditorChoice: "Indian manufacturing quality and software optimization shows promising development",
-        fullSpecs: {
-          display: "6.43\" IPS LCD",
-          processor: "Unisoc Tiger T610",
-          ram: "3GB",
-          storage: "32GB",
-          camera: "13MP + 2MP",
-          frontCamera: "5MP",
-          battery: "5000mAh",
-          os: "Android 12",
-          weight: "177g"
-        }
-      }
-    ]
+// Function to get category icon
+const getCategoryIcon = (category: string) => {
+  switch (category.toLowerCase()) {
+    case "phones":
+      return <Smartphone className="h-6 w-6" />;
+    case "laptops":
+      return <Laptop className="h-6 w-6" />;
+    case "headphones":
+      return <Headphones className="h-6 w-6" />;
+    default:
+      return <Smartphone className="h-6 w-6" />;
   }
 };
 
+interface ProductSpec {
+  display: string;
+  processor: string;
+  ram: string;
+  storage: string;
+  camera: string;
+  frontCamera: string;
+  battery: string;
+  os: string;
+  weight: string;
+}
+
+interface Product {
+  id: number;
+  name: string;
+  badge: string;
+  badgeVariant: 'default' | 'secondary' | 'outline' | 'destructive';
+  price: string;
+  image: string;
+  highlights: string[];
+  pros: string[];
+  cons: string[];
+  quote: string;
+  rating: number;
+  amazonLink: string;
+  flipkartLink: string;
+  whyEditorChoice?: string;
+  fullSpecs: ProductSpec;
+  comparePrice?: {
+    id: string;
+    name: string;
+    image: string;
+    specs: {
+      camera: string;
+      ram: string;
+      storage: string;
+      battery: string;
+      display: string;
+      processor: string;
+    };
+    prices: {
+      amazon: { price: number; link: string; available: boolean };
+      flipkart: { price: number; link: string; available: boolean };
+      reliance: { price: number; link: string; available: boolean };
+      croma: { price: number; link: string; available: boolean };
+    };
+  };
+}
+
+interface Category {
+  title: string;
+  subtitle: string;
+  category: string;
+  icon: string;
+  faqs: Array<{ question: string; answer: string }>;
+  products: Product[];
+}
+
+interface ProductData {
+  [key: string]: Category;
+}
+
 const ProductLanding = () => {
   const { url } = useParams<{ url: string }>();
-  const data = productData[url as keyof typeof productData];
+  const [productData, setProductData] = useState<ProductData | null>(null);
+  const [loading, setLoading] = useState(true);
   const [showNext5, setShowNext5] = useState(false);
   const [showKnowWhy, setShowKnowWhy] = useState<{ [key: number]: boolean }>({});
   const [showComparisonTable, setShowComparisonTable] = useState(false);
   const [showNext5InComparison, setShowNext5InComparison] = useState(false);
+
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const response = await fetch('/src/data/products.json');
+        const data = await response.json();
+        // Transform the image paths to include /src prefix
+        Object.keys(data).forEach(key => {
+          data[key].products = data[key].products.map(product => ({
+            ...product,
+            image: `/src${product.image}`
+          }));
+        });
+        console.log('Loaded product data:', data);
+        setProductData(data);
+      } catch (error) {
+        console.error('Error loading product data:', error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchData();
+  }, []);
+
+  const data = url && productData ? productData[url] : null;
 
   // Get FAQs from product data
   const getFAQs = () => {
@@ -437,6 +204,20 @@ const ProductLanding = () => {
     }
   ];
 
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-background">
+        <Navbar />
+        <div className="container mx-auto px-4 py-16 text-center">
+          <div className="flex items-center justify-center">
+            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div>
+            <span className="ml-3 text-lg">Loading products...</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (!data) {
     return (
       <div className="min-h-screen bg-background">
@@ -468,7 +249,7 @@ const ProductLanding = () => {
           
           <div className="flex items-center mb-4">
             <div className="p-3 bg-primary/20 rounded-lg mr-4">
-              {data.icon}
+              {getCategoryIcon(data.category)}
             </div>
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-2 bg-gradient-primary bg-clip-text text-transparent">
@@ -653,7 +434,7 @@ const ProductLanding = () => {
                                 <span className="font-medium capitalize text-foreground">
                                   {key.replace(/([A-Z])/g, ' $1').trim()}
                                 </span>
-                                <span className="text-muted-foreground">{value}</span>
+                                <span className="text-muted-foreground">{value.toString()}</span>
                               </div>
                             ))}
                           </div>
