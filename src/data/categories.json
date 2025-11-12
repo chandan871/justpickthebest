@@ -13,19 +13,21 @@
         "gradient": "from-primary/20 to-accent/20"
       },
       {
-    "title": "Best phones with 6000mAh battery under ₹12,000",
-    "description": "For heavy users, we handpicked the top 5 long-lasting phones under 12k.",
-    "highlight": "Battery beasts ⚡️",
+    "title": "Best Phones Under ₹12,000 – 6000mAh+ Battery & 5G Performance Picks",
+    "description": "For power users who demand all-day endurance and smooth 5G performance, we handpicked the top 5 long-lasting smartphones under ₹12,000.",
+    "highlight": "Battery beasts with 5G ⚡️",
     "category": "Mobiles",
-    "subcategory": "best-battery-phones-under-12000",
-    "gradient": "from-primary/20 to-accent/20"
+    "subcategory": "best-battery-5g-phones-under-12000",
+    "url": "best-phones-under-12000-6000mah-5g",
+    "gradient": "from-green-400/20 to-emerald-500/20"
   },
   {
-    "title": "Best compact phones under 6 inches (one-hand use)",
-    "description": "Small, powerful, and pocket-friendly phones for 2025.",
-    "highlight": "One-hand champs 🤏",
+    "title": "Best Compact Phones Under 6.4″ – One-Hand Use Picks for 2025 | Small & Powerful",
+    "description": "Discover the best compact phones under 6.4 inches in India 2025. Small, powerful, and pocket-friendly smartphones perfect for one-hand use. Compare specs, prices, and performance.",
+    "highlight": "Small, Powerful & Pocket-Friendly – One-Hand Champs 🤏",
     "category": "Mobiles",
-    "subcategory": "phones-under-5k",
+    "subcategory": "top-compact-phones-under-6-4-inch",
+    "url": "top-compact-phones-under-6-4-inch",
     "gradient": "from-primary/20 to-accent/20"
   },
   {

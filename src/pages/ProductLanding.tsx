@@ -125,7 +125,10 @@ const ProductLanding = () => {
         Object.keys(data).forEach(key => {
           data[key].products = data[key].products.map(product => ({
             ...product,
-            image: `/src${product.image}`
+            image:
+              product.image.startsWith('http://') || product.image.startsWith('https://')
+                ? product.image
+                : `/src${product.image}`
           }));
         });
         console.log('Loaded product data:', data);

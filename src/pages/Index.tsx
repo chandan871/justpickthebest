@@ -66,7 +66,7 @@ const Index = () => {
       highlight: "Lag-free gaming ⚡",
       category: "phones",
       subcategory: "Best Phones Under 20k",
-      url: "best-phones-under-20000",
+      url: "best-gaming-phones-under-20000",
       icon: <Smartphone className="h-5 w-5 text-secondary" />,
       gradient: "from-secondary/20 to-primary/20"
     },
@@ -76,7 +76,7 @@ const Index = () => {
       highlight: "Charge once, last all day 🔋",
       category: "phones",
       subcategory: "Best Phones Under 10k",
-      url: "best-phones-under-15000",
+      url: "top-battery-phones-under-10000",
       icon: <Smartphone className="h-5 w-5 text-accent" />,
       gradient: "from-accent/20 to-secondary/20"
     },
@@ -87,7 +87,7 @@ const Index = () => {
   highlight: "Best value for students & professionals 💻",
   category: "laptops",
   subcategory: "laptops-under-50k",
-  url: "best-laptop-under-50000",
+  url: "top-laptops-under-50000",
   icon: <Laptop className="h-5 w-5 text-primary" />,
   gradient: "from-primary/20 to-secondary/20"
 },
@@ -99,7 +99,7 @@ const Index = () => {
   highlight: "Feature-packed at budget price ⌚",
   category: "smartwatches",
   subcategory: "smartwatches-under-5k",
-  url: "best-smartwatches-under-5000",
+  url: "top-smartwatches-under-5000",
   icon: <Watch className="h-5 w-5 text-secondary" />,
   gradient: "from-secondary/20 to-accent/20"
 },
@@ -154,12 +154,12 @@ const Index = () => {
 
 // Smart TVs
 {
-  title: "Top 5 Smart TVs Under ₹30,000 – 2025 Picks",
-  description: "4K HDR displays, OTT apps, and great sound under ₹30,000.",
+  title: "Top 5 Smart TVs Under ₹20,000 – 2025 Picks",
+  description: "4K HDR displays, OTT apps, and great sound under ₹20,000.",
   highlight: "Cinematic experience at home 📺",
   category: "smart-tvs",
   subcategory: "smart-tvs-under-30k",
-  url: "best-smart-tvs-under-30000",
+  url: "best-smart-tvs-under-20000",
   icon: <ShoppingCart className="h-5 w-5 text-primary" />, // maybe replace with TV icon if you add one
   gradient: "from-primary/20 to-secondary/20"
 },
@@ -178,7 +178,7 @@ const Index = () => {
 
 // Home Theater
 {
-  title: "Top 5 Home Theaters Under ₹20,000 – 2025 Picks",
+  title: "Best Home Theaters Under ₹20,000 – 2025 Picks",
   description: "Surround sound systems for the ultimate movie & music experience.",
   highlight: "Turn your living room into a cinema 🎶",
   category: "home-theaters",
