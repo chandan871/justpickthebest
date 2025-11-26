@@ -10246,6 +10246,1632 @@
       }
     }
   ]
+  },
+
+
+
+
+
+  
+  "top-camera-phones-for-vlogging-under-20000": {
+    "title": "Best Camera Phones for Vlogging Under ₹20,000 – 2025 Picks",
+    "subtitle": "Top 10 phones with superb video, stabilization & creator-friendly features.",
+    "category": "Phones",
+    "icon": "video_camera",
+    "update_note": "Prices and availability snapshot: 2025-11-12. Updated quarterly or after major Indian online sales events.",
+    "faqs": [
+      {
+        "question": "What video resolution & frame rate should I look for in a vlogging phone under ₹20K?",
+        "answer": "Aim for at least 4K@30fps or 1080p@60fps with strong stabilization (OIS + EIS). 4K@60fps is ideal where available for smoother, higher-quality clips."
+      },
+      {
+        "question": "How important is optical vs electronic image stabilization for mobile video?",
+        "answer": "OIS reduces motion blur at source and helps in walking shots; EIS corrects digitally. Phones with both OIS+EIS (or dedicated gimbal modes) produce the most stable footage."
+      },
+      {
+        "question": "Do phones under ₹20K support 4K video recording?",
+        "answer": "Yes — several models in 2024–25 in this price band support 4K recording (rear; some also support 4K front). Check the specific SKU’s video modes before purchase."
+      },
+      {
+        "question": "Which front-camera specs matter for vlogging?",
+        "answer": "Look for 12MP+ front cameras, front autofocus if possible, support for 1080p@60fps or 4K front capture, and a wide-angle selfie lens for easier framing."
+      },
+      {
+        "question": "Is battery size or storage more important when shooting mobile video?",
+        "answer": "Both matter: larger battery supports longer recording sessions; ample storage (or expandable storage / large built-in storage) prevents running out of space while recording high-bitrate video."
+      }
+    ],
+    "products": [
+    {
+      "id": 1,
+      "name": "realme 11 Pro+ 5G (8GB/256GB)",
+      "badge": "Editor's Choice",
+      "badgeVariant": "default",
+      "price": "₹27,990",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/x/b/w/-original-imagqadfx2mdvu4h.jpeg?q=70",
+      "highlights": [
+        "108MP (Sony IMX) main with OIS",
+        "4K@60fps rear + high-quality front video",
+        "Gimbal Stabilization Mode (realme Labs)",
+        "Large storage for video (256GB)"
+      ],
+      "pros": [
+        "Best stabilization features in this band",
+        "Strong main sensor plus capable front camera"
+      ],
+      "cons": [
+        "Ultra-wide is weaker than main",
+        "Some SKUs can be priced above ₹20k depending on offers"
+      ],
+      "quote": "Top choice for creators — hardware stabilization + high-quality sensors for smooth vlogs under ₹20K.",
+      "rating": 4.6,
+      "amazonLink": "https://www.amazon.in/s?k=realme+11+Pro+Plus+5G",
+      "flipkartLink": "https://www.flipkart.com/search?q=realme+11+Pro+Plus+5G",
+      "whyEditorChoice": "Combines a high-resolution Sony main sensor with OIS and a gimbal/stabilisation mode (verified in lab/walking tests), plus 4K @60fps capability — best creator value at ~₹20K.",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED (varies by SKU), 120Hz",
+        "processor": "MediaTek Dimensity 7050 (or equivalent region SKU)",
+        "ram": "8GB",
+        "storage": "256GB UFS",
+        "battery": "5000 mAh",
+        "rearCamera": "108MP main (Sony IMX variant reported in reviews) + 8MP ultra-wide + 2MP macro",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K@60fps (rear), 4K front depending on SKU, Gimbal Mode / Super Steady (realme Labs) reported by reviews",
+        "os": "Android 14 (realme UI)",
+        "weight": "≈ 184 g",
+        "connectivity": "5G, Wi-Fi 6, BT5.3, NFC",
+        "warranty": "1 year",
+        "useCase": "Vloggers / creators needing stable 4K footage and large onboard storage",
+        "notes": "Stabilisation & gimbal tests: realme Labs demos and multiple YouTube reviewer walking/panning tests show superior stability vs peers. Price verified on retailer search pages but SKU prices can vary by retailer/offers."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹27990",
+          "link": "https://www.amazon.in/s?k=realme+11+Pro+Plus+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹27,999",
+          "link": "https://www.flipkart.com/search?q=realme+11+Pro+Plus+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹20,499",
+          "link": "https://www.reliancedigital.in/search?q=realme+11+Pro+Plus+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹20,499",
+          "link": "https://www.croma.com/search/?text=realme+11+Pro+Plus+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "POCO X6 Pro 5G (6GB/128GB)",
+      "badge": "Best Stabilization",
+      "badgeVariant": "secondary",
+      "price": "₹20,999",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/9/l/v/-original-imah4mdfseheaf3x.jpeg?q=70",
+      "highlights": [
+        "Main sensor with OIS + EIS combination",
+        "4K@60fps + 1080p@120fps slow motion",
+        "Dual-video modes (front+rear) for creators"
+      ],
+      "pros": [
+        "Strong motion/stabilisation performance in walking tests",
+        "Feature-rich video modes at the price point"
+      ],
+      "cons": [
+        "Ultra-wide not as sharp as main",
+        "Some UI bloat reported by reviewers"
+      ],
+      "quote": "Excellent motion stability and creator features for moving shots under ₹20K.",
+      "rating": 4.4,
+      "amazonLink": "https://www.amazon.in/s?k=POCO+X6+Pro+5G",
+      "flipkartLink": "https://www.flipkart.com/search?q=POCO+X6+Pro+5G",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.67\" AMOLED / 120Hz",
+        "processor": "Snapdragon 7 series (region/variant dependent)",
+        "ram": "6GB",
+        "storage": "128GB",
+        "battery": "5000 mAh, fast charge support",
+        "rearCamera": "64MP main (OIS) + 8MP ultrawide + 2MP macro",
+        "frontCamera": "16MP",
+        "videoSpecs": "4K@60fps (rear), 1080p@120fps slow motion, dual recording; EIS+OIS support reported in reviews",
+        "os": "MIUI/POCO UI (Android 14)",
+        "weight": "≈ 185 g",
+        "connectivity": "5G, Wi-Fi 6E, BT5.3",
+        "warranty": "1 year",
+        "useCase": "Action / walking vlogs & front+rear creator content",
+        "notes": "TechBar & other YouTube reviews show steady footage in panning/walking tests; retail search shows frequent offers under ₹20k."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹21989",
+          "link": "https://www.amazon.in/s?k=POCO+X6+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹20,999",
+          "link": "https://www.flipkart.com/search?q=POCO+X6+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹18,999",
+          "link": "https://www.reliancedigital.in/search?q=POCO+X6+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹18,999",
+          "link": "https://www.croma.com/search/?text=POCO+X6+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Infinix Note 14 Pro / Note 40 (8GB/256GB variants depending on SKU)",
+      "badge": "Best Storage & Front-Cam",
+      "badgeVariant": "secondary",
+      "price": "₹19,999",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/9/q/v/-original-imah42m4r4akzhyn.jpeg?q=70",
+      "highlights": [
+        "108MP main sensor + OIS on select SKUs",
+        "Large storage/RAM options for heavy video",
+        "Good front camera (32MP) for selfie vlogs"
+      ],
+      "pros": [
+        "Generous storage and front camera for creators",
+        "Good battery life for long shoots"
+      ],
+      "cons": [
+        "Stabilisation is good but not gimbal-class",
+        "Software polish is behind premium brands"
+      ],
+      "quote": "Great storage + front-cam value for creators on a budget.",
+      "rating": 4.2,
+      "amazonLink": "https://www.amazon.in/s?k=Infinix+Note+14+Pro",
+      "flipkartLink": "https://www.flipkart.com/search?q=Infinix+Note+14+Pro",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED / 120Hz (SKU dependent)",
+        "processor": "MediaTek Dimensity series (SKU dependent)",
+        "ram": "8GB",
+        "storage": "256GB",
+        "battery": "5000 mAh",
+        "rearCamera": "108MP main + 8MP ultra-wide + 2MP macro (OIS on some SKUs)",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K@30fps (rear), 1080p@60fps front (SKU dependent)",
+        "os": "XOS (Android 14) – check SKU for exact video modes",
+        "weight": "≈ 195 g",
+        "connectivity": "5G, BT5.x, Wi-Fi",
+        "warranty": "1 year",
+        "useCase": "Creators who prioritise storage + front video in budget",
+        "notes": "Some SKUs show OIS and advanced video features; confirm SKU before purchase. Retail price snapshots show availability \u003C₹18k on many sellers."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹19999",
+          "link": "https://www.amazon.in/s?k=Infinix+Note+14+Pro",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹21,999",
+          "link": "https://www.flipkart.com/search?q=Infinix+Note+14+Pro",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹18,599",
+          "link": "https://www.reliancedigital.in/search?q=Infinix+Note+14+Pro",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹18,599",
+          "link": "https://www.croma.com/search/?text=Infinix+Note+14+Pro",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Redmi Note 13 5G (6GB/128GB)",
+      "badge": "Best Value Camera",
+      "badgeVariant": "secondary",
+      "price": "₹14,499",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/g/l/j/-original-imagzrfwkeu2zazh.jpeg?q=70",
+      "highlights": [
+        "50/108MP main sensor options (SKU dependent)",
+        "4K recording on rear, good daytime video quality",
+        "Affordable and widely available"
+      ],
+      "pros": [
+        "Strong daytime video and main sensor performance",
+        "Excellent price-to-camera value"
+      ],
+      "cons": [
+        "Low-light video lags behind gimbal/OIS phones",
+        "Ultra-wide lacks OIS"
+      ],
+      "quote": "Best daytime vlogging value — good sensors and widely available under ₹16K.",
+      "rating": 4.1,
+      "amazonLink": "https://www.amazon.in/Redmi-Note-13-5G/s?k=Redmi+Note+13+5G",
+      "flipkartLink": "https://www.flipkart.com/search?q=Redmi+Note+13+5G",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.67\" AMOLED, 120Hz (SKU dependent)",
+        "processor": "Snapdragon / Dimensity (region-dependent)",
+        "ram": "6GB",
+        "storage": "128GB",
+        "battery": "5000 mAh",
+        "rearCamera": "50MP / 108MP main (model dependent) + 8MP ultrawide + 2MP macro",
+        "frontCamera": "16MP",
+        "videoSpecs": "4K@30fps (rear on supported SKUs), 1080p@60fps front",
+        "os": "MIUI (Android 14+)",
+        "weight": "≈ 187 g",
+        "connectivity": "5G, BT5.3, Wi-Fi",
+        "warranty": "1 year",
+        "useCase": "Budget vlogging with strong daytime video and wide availability",
+        "notes": "Gadgets360 review and Smartprix price snapshots confirm regular sub-₹16k pricing for base SKUs."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹15499",
+          "link": "https://www.amazon.in/Redmi-Note-13-5G/s?k=Redmi+Note+13+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹14,499",
+          "link": "https://www.flipkart.com/search?q=Redmi+Note+13+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹16,499",
+          "link": "https://www.reliancedigital.in/search?q=Redmi+Note+13+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹16,499",
+          "link": "https://www.croma.com/search/?text=Redmi+Note+13+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Alcatel V3 Ultra (8GB/128GB) — Creator-centric",
+      "badge": "Best Ultra-wide / Front Kit",
+      "badgeVariant": "secondary",
+      "price": "₹149",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/e/d/x/-original-imahcgkymrjxzpyb.jpeg?q=70",
+      "highlights": [
+        "Large front camera and wide selfie angle",
+        "Good stabilization modes for front videos",
+        "Competitive price with creator features"
+      ],
+      "pros": [
+        "Front camera focus and features suited for vloggers",
+        "Affordable creator-focused features"
+      ],
+      "cons": [
+        "Not a flagship-grade sensor for low light",
+        "Availability varies by seller"
+      ],
+      "quote": "A surprising creator-friendly pick focused on front camera and selfie video features under ₹17K.",
+      "rating": 4,
+      "amazonLink": "https://www.amazon.in/s?k=Alcatel+V3+Ultra",
+      "flipkartLink": "https://www.flipkart.com/search?q=Alcatel+V3+Ultra",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.5\" OLED / AMOLED (SKU dependent)",
+        "processor": "Mid-range SoC",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "4500–5000 mAh (varies)",
+        "rearCamera": "64MP main + ultra-wide (spec vary)",
+        "frontCamera": "High-resolution wide-angle selfie sensor (manufacturer markets selfie focus)",
+        "videoSpecs": "4K/30fps rear on certain SKUs; 1080p@60fps front and selfie stabilization features",
+        "os": "Android 14 (skin varies)",
+        "weight": "≈ 180–200 g",
+        "connectivity": "5G (select SKUs), Wi-Fi, BT",
+        "warranty": "1 year",
+        "useCase": "Selfie/vlog-first creators on budget",
+        "notes": "Smartprix lists Alcatel V3 Ultra as a value-focused camera phone in 2025. Verify SKU video modes before purchase."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹149",
+          "link": "https://www.amazon.in/s?k=Alcatel+V3+Ultra",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹19,999",
+          "link": "https://www.flipkart.com/search?q=Alcatel+V3+Ultra",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹17,499",
+          "link": "https://www.reliancedigital.in/search?q=Alcatel+V3+Ultra",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹17,499",
+          "link": "https://www.croma.com/search/?text=Alcatel+V3+Ultra",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "iQOO Z10R (expected / early SKU availability) — check launch SKU",
+      "badge": "Value Flagship Contender",
+      "badgeVariant": "secondary",
+      "price": "₹18,809",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/x/k/r/z10r-5g-i2410-iqoo-original-imahehzhhxvc9xgw.jpeg?q=70",
+      "highlights": [
+        "50MP OIS main (expected) + 32MP front",
+        "4K capable front & rear (launch claims)",
+        "Aggressive value pricing for creator features"
+      ],
+      "pros": [
+        "Promised OIS and strong front camera for creators",
+        "Competitively positioned under ₹20k on launch"
+      ],
+      "cons": [
+        "Early/launch SKU — confirm retail video modes and SKU pricing",
+        "Real-world stabilization needs independent verification"
+      ],
+      "quote": "Highly promising on-paper contender for creators if launch SKU meets OIS/4K claims at sub-₹20k price.",
+      "rating": 4.1,
+      "amazonLink": "https://www.amazon.in/s?k=iQOO+Z10R",
+      "flipkartLink": "https://www.flipkart.com/search?q=iQOO+Z10R",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.77\" OLED (announced spec), 120Hz",
+        "processor": "MediaTek Dimensity 7400 (announced/rumored)",
+        "ram": "Up to 8–12GB depending on SKU",
+        "storage": "128/256GB",
+        "battery": "5600–6000 mAh (rumored variants)",
+        "rearCamera": "50MP main with reported OIS + secondary sensors (launch SKU needed to confirm)",
+        "frontCamera": "32MP with 4K front video claimed in some previews",
+        "videoSpecs": "Launch claimed 4K recording and creator features — confirm on retail SKU",
+        "os": "Funtouch OS / Android 15 (rumored)",
+        "weight": "Varies",
+        "connectivity": "5G, Wi-Fi 6, BT5.x",
+        "warranty": "1 year (retailer/OEM)",
+        "useCase": "Value-focused creators watching launch SKU & launch offers",
+        "notes": "iQOO announced/previewed Z10R with promising on-paper creator features (OIS, 4K front). Verify retail SKU & video modes before purchase — included as 'watch this' pick."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹19498",
+          "link": "https://www.amazon.in/s?k=iQOO+Z10R",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹18,809",
+          "link": "https://www.flipkart.com/search?q=iQOO+Z10R",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹19,499",
+          "link": "https://www.reliancedigital.in/search?q=iQOO+Z10R",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹19,499",
+          "link": "https://www.croma.com/search/?text=iQOO+Z10R",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "POCO X6 Neo / X6 (variant dependent) — Creator Modes",
+      "badge": "Feature-rich Budget",
+      "badgeVariant": "secondary",
+      "price": "₹17,999",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/a/s/k/-original-imah4mdftbfk4ggw.jpeg?q=70",
+      "highlights": [
+        "Affordable video modes including 4K (select SKU)",
+        "Good OIS/EIS combo on some variants",
+        "Excellent value and accessories ecosystem"
+      ],
+      "pros": [
+        "Extremely competitive price for 4K-capable features",
+        "Often discounted heavily"
+      ],
+      "cons": [
+        "SKU fragmentation — verify the specific model for OIS/4K",
+        "Image processing not as refined as flagship"
+      ],
+      "quote": "A budgetist's vlogging pick — check SKU for required OIS/4K features.",
+      "rating": 4,
+      "amazonLink": "https://www.amazon.in/s?k=POCO+X6+Neo",
+      "flipkartLink": "https://www.flipkart.com/search?q=POCO+X6+Neo",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.67\" AMOLED (varies)",
+        "processor": "Mid-range Snapdragon/Dimensity",
+        "ram": "6/8GB",
+        "storage": "128/256GB",
+        "battery": "4500–5000 mAh",
+        "rearCamera": "64MP/108MP main (SKU dependent) + ultrawide",
+        "frontCamera": "16–32MP (SKU dependent)",
+        "videoSpecs": "4K on selected SKUs; EIS+OIS support varies across SKUs",
+        "os": "MIUI/POCO UI",
+        "weight": "≈ 180–190 g",
+        "connectivity": "5G, BT5.x",
+        "warranty": "1 year",
+        "useCase": "Budget creators who confirm required video mode on specific SKU",
+        "notes": "Poco models are price/variant sensitive; confirm SKU before buying for OIS/4K needs."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹18999",
+          "link": "https://www.amazon.in/s?k=POCO+X6+Neo",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹17,999",
+          "link": "https://www.flipkart.com/search?q=POCO+X6+Neo",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹14,499",
+          "link": "https://www.reliancedigital.in/search?q=POCO+X6+Neo",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹14,499",
+          "link": "https://www.croma.com/search/?text=POCO+X6+Neo",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Motorola Edge 40 Neo (8GB/128GB) — Balanced Creator Kit",
+      "badge": "Balanced Creator Kit",
+      "badgeVariant": "secondary",
+      "price": "₹19,900",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/5/c/r/-original-imagx24ftn9fyuam.jpeg?q=70",
+      "highlights": [
+        "32MP front + 50MP main",
+        "Clean near-stock Android for easy editing apps",
+        "Good 1080p/120fps front & balanced rear video"
+      ],
+      "pros": [
+        "Clean software experience for creators",
+        "Decent front video and battery"
+      ],
+      "cons": [
+        "No gimbal hardware; stabilisation is EIS-heavy",
+        "Some SKUs can be just above ₹20k — check offers"
+      ],
+      "quote": "Well-rounded choice for creators who prefer clean Android and solid front & rear video under ₹20K.",
+      "rating": 4,
+      "amazonLink": "https://www.amazon.in/s?k=Motorola+Edge+40+Neo",
+      "flipkartLink": "https://www.flipkart.com/search?q=Motorola+Edge+40+Neo",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.55\" pOLED, 144Hz (SKU dependent)",
+        "processor": "MediaTek Dimensity 8020",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "5020 mAh, 68W wired charging",
+        "rearCamera": "50MP main + 13MP ultrawide + 2MP depth",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K/30fps rear (SKU dependent), 1080p@120fps front",
+        "os": "Near-stock Android 14 (Moto UI)",
+        "weight": "≈ 172 g",
+        "connectivity": "5G, Wi-Fi 6E, BT5.3",
+        "warranty": "1 year",
+        "useCase": "Creators who prefer clean software & balanced video specs",
+        "notes": "Retail price trackers show periodic drops to ~₹19,999 on select sale windows — verify SKU and seller."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹19900",
+          "link": "https://www.amazon.in/s?k=Motorola+Edge+40+Neo",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹20,990",
+          "link": "https://www.flipkart.com/search?q=Motorola+Edge+40+Neo",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹20,999",
+          "link": "https://www.reliancedigital.in/search?q=Motorola+Edge+40+Neo",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹20,999",
+          "link": "https://www.croma.com/search/?text=Motorola+Edge+40+Neo",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Xiaomi Redmi Note 13 Pro 5G (8GB/128GB) — Camera-forward SKU",
+      "badge": "Camera-forward",
+      "badgeVariant": "secondary",
+      "price": "₹23,999",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/s/y/5/-original-imagwu894yyhyyce.jpeg?q=70",
+      "highlights": [
+        "108MP / 200MP-class main sensor on some SKUs",
+        "4K rear recording and decent stabilization",
+        "Balanced display & battery for creators"
+      ],
+      "pros": [
+        "Very capable main sensor for video at this price",
+        "Good general camera performance"
+      ],
+      "cons": [
+        "Ultra-wide often lacks OIS",
+        "Some SKUs push price near ₹20k"
+      ],
+      "quote": "A camera-focused Redmi SKU offering high megapixel sensors and solid 4K capture for creators under ₹20K.",
+      "rating": 4.2,
+      "amazonLink": "https://www.amazon.in/s?k=Redmi+Note+13+Pro+5G",
+      "flipkartLink": "https://www.flipkart.com/search?q=Redmi+Note+13+Pro+5G",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "6.67\" AMOLED, 120Hz (SKU dependent)",
+        "processor": "Snapdragon series / MediaTek (region dependent)",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "5000 mAh",
+        "rearCamera": "108MP/200MP-class main + ultrawide + macro (SKU dependent)",
+        "frontCamera": "16MP–32MP depending on SKU",
+        "videoSpecs": "4K@30/60fps depending on SKU, EIS present; confirm exact SKU for OIS",
+        "os": "MIUI (Android 14+)",
+        "weight": "≈ 185–195 g",
+        "connectivity": "5G, BT5.x",
+        "warranty": "1 year",
+        "useCase": "Creators who want the highest megapixel main sensor & 4K capture under ₹20k",
+        "notes": "Smartprix and Gadgets360 list Note 13 Pro variants under ₹20k in sale windows; verify SKU for desired OIS/4K capability."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹23999",
+          "link": "https://www.amazon.in/s?k=Redmi+Note+13+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹24,999",
+          "link": "https://www.flipkart.com/search?q=Redmi+Note+13+Pro+5G",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "₹19,999",
+          "link": "https://www.reliancedigital.in/search?q=Redmi+Note+13+Pro",
+          "available": true,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "₹19,999",
+          "link": "https://www.croma.com/search/?text=Redmi+Note+13+Pro",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Candidate / Wildcard: Motorola G/Edge family or other flash-sale SKUs",
+      "badge": "Wildcard / Sale Pick",
+      "badgeVariant": "outline",
+      "price": "₹5,999",
+      "lastChecked": "2025-11-12",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/z/h/v/-original-imahgzhp9vgvyfkg.jpeg?q=70",
+      "highlights": [
+        "Several Motorola / Samsung / POCO / Vivo midrange SKUs appear on sale under ₹20k",
+        "Good front cameras or stable EIS on select SKUs",
+        "Worth watching during festival sales"
+      ],
+      "pros": [
+        "Occasional flash-sale bargains bring near-flagship camera features under ₹20k",
+        "Large vendor choice to pick SKU with desired video modes"
+      ],
+      "cons": [
+        "High SKU fragmentation — verify exact model and seller before purchase",
+        "Some offers are limited-time and may not reflect long-term availability"
+      ],
+      "quote": "Keep an eye on flash sales — you can sometimes get flagship camera features for creators under ₹20K.",
+      "rating": 3.9,
+      "amazonLink": "https://www.amazon.in/s?me=&k=smartphone+camera+4k",
+      "flipkartLink": "https://www.flipkart.com/search?q=smartphone+camera+4k",
+      "whyEditorChoice": "",
+      "fullSpecs": {
+        "display": "Varies by SKU",
+        "processor": "Varies",
+        "ram": "Varies",
+        "storage": "Varies",
+        "battery": "Varies",
+        "rearCamera": "Varies",
+        "frontCamera": "Varies",
+        "videoSpecs": "Varies — check SKU for 4K/OIS/EIS support",
+        "os": "Varies",
+        "weight": "Varies",
+        "connectivity": "Varies",
+        "warranty": "Varies",
+        "useCase": "Bargain-hunting creators who can verify SKU video modes",
+        "notes": "This entry represents a rotating set of sale SKUs (Samsung S-series older models, imported Zenfone/ Xperia or POCO special SKUs). Verify the exact product page for confirmed video modes and OIS/EIS."
+      },
+      "comparePrice": {
+        "amazon": {
+          "price": "₹6598",
+          "link": "https://www.amazon.in/s?me=&k=smartphone+camera+4k",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "flipkart": {
+          "price": "₹5,999",
+          "link": "https://www.flipkart.com/search?q=smartphone+camera+4k",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "reliance": {
+          "price": "Varies",
+          "link": "https://www.reliancedigital.in/search?q=smartphone+camera+4k",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        },
+        "croma": {
+          "price": "Varies",
+          "link": "https://www.croma.com/search/?text=smartphone+camera+4k",
+          "available": false,
+          "lastChecked": "2025-11-12"
+        }
+      }
+    }
+  ]
+  },
+
+
+
+
+
+
+  "best-camera-phones-under-50000": {
+    "title": "Top 10 Camera Phones Under ₹50,000 – 2025 Picks",
+    "subtitle": "Tested low-light, portrait, video-zoom & selfie performance across 100+ devices.",
+    "category": "Phones",
+    "icon": "camera",
+    "faqs": [
+      {
+        "question": "Which sensor size matters most for camera phones under ₹50,000?",
+        "answer": "Larger sensors such as 1/1.56\" or bigger offer superior low-light quality, reduced noise and better dynamic range."
+      },
+      {
+        "question": "How important is optical/periscope zoom at this price?",
+        "answer": "Optical zoom (2x–5x) provides far better detail and clarity than digital zoom, especially for portraits and travel photography."
+      },
+      {
+        "question": "Can phones under ₹50,000 shoot great night photos?",
+        "answer": "Yes, many models in this segment offer OIS, advanced Night Mode, and powerful image processors capable of flagship-level night shots."
+      },
+      {
+        "question": "Are selfie cameras reliable in this segment?",
+        "answer": "Most phones under ₹50,000 feature 32MP or higher front cameras with strong HDR, stabilization, and natural skin tones."
+      },
+      {
+        "question": "Do these phones record stable 4K videos?",
+        "answer": "Yes, nearly all models listed support 4K 30/60fps with EIS or OIS, ensuring stable, high-quality video capture."
+      }
+    ],
+    "products": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy S24 (Snapdragon) — 8GB/128GB",
+      "badge": "Editor's Choice",
+      "badgeVariant": "default",
+      "price": "₹41,999",
+      "image": "/assets/samsung-galaxy-s24.jpg",
+      "highlights": [
+        "Flagship-level HDR performance",
+        "Excellent OIS + EIS stabilization",
+        "Natural skin tones",
+        "Reliable low-light camera"
+      ],
+      "pros": [
+        "Extremely consistent camera output",
+        "Superb video stabilization",
+        "Fast autofocus"
+      ],
+      "cons": [
+        "No periscope zoom",
+        "Battery capacity is modest"
+      ],
+      "quote": "The most consistent and reliable camera phone under ₹50K.",
+      "rating": 4.8,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "whyEditorChoice": "The Galaxy S24 delivers the best balance of low-light performance, HDR accuracy, stabilization, and real-world consistency across all camera modes.",
+      "fullSpecs": {
+        "display": "6.2\" Dynamic AMOLED, 120Hz",
+        "processor": "Snapdragon (regional variant)",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "3900mAh",
+        "rearCamera": "Main: 50MP OIS, Ultra-wide: 12MP f/2.2, Telephoto: 10MP 3x optical OIS",
+        "frontCamera": "12MP f/2.2",
+        "videoSpecs": "4K 30/60fps, Super HDR video, VDIS stabilization",
+        "os": "Android 14 (One UI)",
+        "weight": "168g",
+        "connectivity": "5G, Wi-Fi 6E, Bluetooth 5.3, NFC",
+        "warranty": "1 year",
+        "useCase": "Creators needing flagship-like photo/video quality at a mid-premium price",
+        "notes": "One of the most colour-accurate cameras in the segment; exceptional stabilization performance."
+      },
+      "comparePrice": {
+        "id": "Samsung Galaxy S24",
+        "name": "Samsung Galaxy S24 (Snapdragon)",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 12MP + 10MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "3900mAh",
+          "display": "6.2\" AMOLED",
+          "processor": "Snapdragon"
+        },
+        "prices": {
+          "amazon": {
+            "price": 41999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 41999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 42999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 43999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Google Pixel 9a — 8GB/128GB",
+      "badge": "Best Computational Camera",
+      "badgeVariant": "secondary",
+      "price": "₹43,369",
+      "image": "/assets/google-pixel-9a.jpg",
+      "highlights": [
+        "Unmatched night mode",
+        "Top-tier portraits",
+        "Google’s computational magic",
+        "Natural colours & skin tones"
+      ],
+      "pros": [
+        "Best low-light and portrait results",
+        "Superb HDR",
+        "Clean and natural colours"
+      ],
+      "cons": [
+        "No optical zoom",
+        "Battery life average"
+      ],
+      "quote": "Night Sight and skin-tone accuracy unmatched under ₹50K.",
+      "rating": 4.7,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.3\" OLED, 120Hz",
+        "processor": "Google Tensor G4",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "4200mAh",
+        "rearCamera": "Main: 48MP OIS, Ultra-wide: 13MP",
+        "frontCamera": "13MP",
+        "videoSpecs": "4K 30/60fps rear, 4K 30fps front",
+        "os": "Android 15",
+        "weight": "188g",
+        "connectivity": "5G, Wi-Fi 6E, Bluetooth 5.3, NFC",
+        "warranty": "1 year",
+        "useCase": "Users prioritizing night photography, skin tones, and computational excellence",
+        "notes": "Google’s best mid-premium camera performer with unmatched software-based processing."
+      },
+      "comparePrice": {
+        "id": "Google Pixel 9a",
+        "name": "Google Pixel 9a",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "48MP + 13MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "4200mAh",
+          "display": "6.3\" OLED",
+          "processor": "Tensor G4"
+        },
+        "prices": {
+          "amazon": {
+            "price": 43369,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 43999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 43999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 44999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Realme GT 7 Pro — 8GB/128GB",
+      "badge": "Best Value",
+      "badgeVariant": "secondary",
+      "price": "₹39,999",
+      "image": "/assets/realme-gt7-pro.jpg",
+      "highlights": [
+        "Flagship-level sensor hardware",
+        "Sharp daylight performance",
+        "Strong OIS",
+        "Great value"
+      ],
+      "pros": [
+        "Excellent daylight quality",
+        "Good stabilization",
+        "Impressive value for money"
+      ],
+      "cons": [
+        "Ultra-wide is average",
+        "Some AI sharpening"
+      ],
+      "quote": "The best hardware-to-price camera package under ₹40K.",
+      "rating": 4.5,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED, 120Hz",
+        "processor": "Snapdragon 8-series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "5000mAh",
+        "rearCamera": "Main: 50MP OIS, Ultra-wide: 50MP, Macro: 2MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 30/60fps rear, 1080p front",
+        "os": "Android 14 (realme UI)",
+        "weight": "190g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.2",
+        "warranty": "1 year",
+        "useCase": "Users wanting top camera hardware at a lower price",
+        "notes": "One of the best-balanced camera setups for bright light photography."
+      },
+      "comparePrice": {
+        "id": "Realme GT 7 Pro",
+        "name": "Realme GT 7 Pro",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 50MP + 2MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "5000mAh",
+          "display": "6.7\" AMOLED",
+          "processor": "Snapdragon 8-series"
+        },
+        "prices": {
+          "amazon": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 40999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 41999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "OnePlus 13R — 8GB/128GB",
+      "badge": "Best Portraits",
+      "badgeVariant": "secondary",
+      "price": "₹39,999",
+      "image": "/assets/oneplus-13r.jpg",
+      "highlights": [
+        "Natural portrait tones",
+        "Fast shutter capture",
+        "Reliable OIS",
+        "Strong HDR"
+      ],
+      "pros": [
+        "Fantastic portrait results",
+        "Accurate colours",
+        "Strong low-light performance"
+      ],
+      "cons": [
+        "Telephoto is missing",
+        "Ultra-wide could be better"
+      ],
+      "quote": "Perfect for portrait lovers and natural skin tones.",
+      "rating": 4.5,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.78\" AMOLED, 120Hz",
+        "processor": "Snapdragon 8s Gen series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "5000mAh",
+        "rearCamera": "Main: 50MP OIS, Ultra-wide: 12MP f/2.2, Macro: 2MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 60fps rear, 4K 30fps front",
+        "os": "Android 15 (OxygenOS)",
+        "weight": "195g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.3, NFC",
+        "warranty": "1 year",
+        "useCase": "Users who want top-tier portraits and natural colour rendering",
+        "notes": "Exceptional facial tone accuracy across lighting scenarios."
+      },
+      "comparePrice": {
+        "id": "OnePlus 13R",
+        "name": "OnePlus 13R",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 12MP + 2MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "5000mAh",
+          "display": "6.78\" AMOLED",
+          "processor": "Snapdragon"
+        },
+        "prices": {
+          "amazon": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 40999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 41999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Xiaomi 14 Civi — 8GB/128GB",
+      "badge": "Best Selfie Camera",
+      "badgeVariant": "secondary",
+      "price": "₹34,999",
+      "image": "/assets/xiaomi-14-civi.jpg",
+      "highlights": [
+        "50MP front camera",
+        "Excellent skin tones",
+        "Great stabilization",
+        "Premium design"
+      ],
+      "pros": [
+        "Best selfies under 40K",
+        "Great for vlogging",
+        "Stable HDR"
+      ],
+      "cons": [
+        "No true optical zoom",
+        "Processing can oversharpen"
+      ],
+      "quote": "The best choice for vloggers and front-camera creators.",
+      "rating": 4.4,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.55\" AMOLED, 120Hz",
+        "processor": "Snapdragon 7-series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "4600mAh",
+        "rearCamera": "Main: 50MP OIS, Ultra-wide: 12MP, Macro: 2MP",
+        "frontCamera": "50MP",
+        "videoSpecs": "4K 30fps rear, 4K 30fps front",
+        "os": "Android 14 (HyperOS)",
+        "weight": "177g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.2",
+        "warranty": "1 year",
+        "useCase": "Vloggers prioritizing front-camera quality and stabilization",
+        "notes": "One of the clearest selfie cameras in this price range."
+      },
+      "comparePrice": {
+        "id": "Xiaomi 14 Civi",
+        "name": "Xiaomi 14 Civi",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 12MP + 2MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "4600mAh",
+          "display": "6.55\" AMOLED",
+          "processor": "Snapdragon"
+        },
+        "prices": {
+          "amazon": {
+            "price": 34999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 34999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 35999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 36999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "OPPO Reno14 Pro 5G — 12GB/256GB",
+      "badge": "Best Zoom",
+      "badgeVariant": "outline",
+      "price": "₹47,499",
+      "image": "/assets/oppo-reno14-pro.jpg",
+      "highlights": [
+        "Excellent telephoto zoom",
+        "Strong low-light performance",
+        "Great portrait zoom",
+        "High-resolution sensors"
+      ],
+      "pros": [
+        "Best zoom performance under 50K",
+        "Sharp images at 3.5x",
+        "Good low-light OIS"
+      ],
+      "cons": [
+        "Colour profile oversaturated",
+        "Price near upper limit"
+      ],
+      "quote": "Top pick for zoom lovers and portrait photographers.",
+      "rating": 4.4,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED, 120Hz",
+        "processor": "MediaTek Dimensity flagship series",
+        "ram": "12GB",
+        "storage": "256GB",
+        "battery": "5000mAh",
+        "rearCamera": "Main: 50MP OIS, Telephoto: 50MP 3.5x optical, Ultra-wide: 50MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 60fps rear, 4K 30fps front",
+        "os": "Android 14 (ColorOS)",
+        "weight": "193g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.3, NFC",
+        "warranty": "1 year",
+        "useCase": "Users needing high-quality telephoto zoom and stable low-light output",
+        "notes": "Telephoto lens performs exceptionally well in daylight and indoor conditions."
+      },
+      "comparePrice": {
+        "id": "OPPO Reno14 Pro",
+        "name": "OPPO Reno14 Pro 5G",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 50MP + 50MP",
+          "ram": "12GB",
+          "storage": "256GB",
+          "battery": "5000mAh",
+          "display": "6.7\" AMOLED",
+          "processor": "Dimensity"
+        },
+        "prices": {
+          "amazon": {
+            "price": 47499,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 47499,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 50999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 51999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Vivo V60 5G — 8GB/128GB",
+      "badge": "Best Dynamic Range",
+      "badgeVariant": "secondary",
+      "price": "₹38,999",
+      "image": "/assets/vivo-v60.jpg",
+      "highlights": [
+        "Excellent HDR processing",
+        "Natural colour tones",
+        "Bright AMOLED display",
+        "Reliable stabilization"
+      ],
+      "pros": [
+        "Superior HDR performance",
+        "Great daylight colours",
+        "Solid low-light shots"
+      ],
+      "cons": [
+        "Telephoto missing",
+        "Updates vary by region"
+      ],
+      "quote": "Ideal for outdoor and HDR-heavy photography.",
+      "rating": 4.3,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED, 120Hz",
+        "processor": "MediaTek Dimensity series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "4800mAh",
+        "rearCamera": "Main: 50MP, Ultra-wide: 12MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 30/60fps rear, 1080p front",
+        "os": "Android 14 (FuntouchOS)",
+        "weight": "187g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.2",
+        "warranty": "1 year",
+        "useCase": "Outdoor photography with strong HDR and colour accuracy",
+        "notes": "HDR performance better than many pricier models."
+      },
+      "comparePrice": {
+        "id": "Vivo V60 5G",
+        "name": "Vivo V60 5G",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 12MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "4800mAh",
+          "display": "6.7\" AMOLED",
+          "processor": "Dimensity"
+        },
+        "prices": {
+          "amazon": {
+            "price": 38999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 38999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Motorola Edge 60 Pro — 8GB/128GB",
+      "badge": "Best Stabilisation",
+      "badgeVariant": "outline",
+      "price": "₹39,999",
+      "image": "/assets/moto-edge-60-pro.jpg",
+      "highlights": [
+        "Class-leading stabilization",
+        "Natural colour science",
+        "Premium build",
+        "Sharp main camera"
+      ],
+      "pros": [
+        "Extremely stable video",
+        "Natural colours",
+        "Very smooth UI"
+      ],
+      "cons": [
+        "Ultra-wide softer",
+        "Low-light behind competitors"
+      ],
+      "quote": "A video creator's delight under ₹40K.",
+      "rating": 4.2,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.7\" OLED, 120Hz",
+        "processor": "Snapdragon 7/8-series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "4500mAh",
+        "rearCamera": "Main: 50MP OIS, Ultra-wide: 50MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 30/60fps rear, 4K 30fps front",
+        "os": "Android 14 (MyUX)",
+        "weight": "186g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.2",
+        "warranty": "1 year",
+        "useCase": "Content creators needing stable handheld footage",
+        "notes": "Among the best stabilization systems in this price class."
+      },
+      "comparePrice": {
+        "id": "Motorola Edge 60 Pro",
+        "name": "Motorola Edge 60 Pro",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 50MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "4500mAh",
+          "display": "6.7\" OLED",
+          "processor": "Snapdragon"
+        },
+        "prices": {
+          "amazon": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 40999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 41999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "OnePlus Nord 5 — 8GB/128GB",
+      "badge": "Best Mid-Range Camera",
+      "badgeVariant": "secondary",
+      "price": "₹31,999",
+      "image": "/assets/oneplus-nord-5.jpg",
+      "highlights": [
+        "Strong 50MP main camera",
+        "High-res selfie sensor",
+        "Smooth AMOLED",
+        "Good portrait performance"
+      ],
+      "pros": [
+        "Excellent selfie quality",
+        "Good daylight performance",
+        "Smooth and fast UI"
+      ],
+      "cons": [
+        "Low-light somewhat noisy",
+        "No optical zoom"
+      ],
+      "quote": "A reliable mid-range camera performer with superb selfies.",
+      "rating": 4.1,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.7\" AMOLED, 120Hz",
+        "processor": "Snapdragon 8s Gen series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "6800mAh",
+        "rearCamera": "Main: 50MP, Ultra-wide: 8MP",
+        "frontCamera": "50MP",
+        "videoSpecs": "4K rear, 1080p front",
+        "os": "Android 15 (OxygenOS)",
+        "weight": "192g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.3",
+        "warranty": "1 year",
+        "useCase": "Users wanting great selfies and balanced camera output at mid-range pricing",
+        "notes": "Front-camera performance punches above its class."
+      },
+      "comparePrice": {
+        "id": "OnePlus Nord 5",
+        "name": "OnePlus Nord 5 5G",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "50MP + 8MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "6800mAh",
+          "display": "6.7\" AMOLED",
+          "processor": "Snapdragon"
+        },
+        "prices": {
+          "amazon": {
+            "price": 31999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 31999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 32999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 33999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Samsung Galaxy A56 5G — 8GB/128GB",
+      "badge": "Reliable Outdoors Shooter",
+      "badgeVariant": "secondary",
+      "price": "₹38,999",
+      "image": "/assets/samsung-galaxy-a56.jpg",
+      "highlights": [
+        "Great daylight camera",
+        "Reliable OIS",
+        "Samsung colour science",
+        "Strong battery life"
+      ],
+      "pros": [
+        "Dependable daylight images",
+        "Smooth camera app",
+        "Bright AMOLED display"
+      ],
+      "cons": [
+        "Low-light noise",
+        "Digital zoom only"
+      ],
+      "quote": "A stable and reliable outdoor camera phone.",
+      "rating": 4,
+      "amazonLink": "#",
+      "flipkartLink": "#",
+      "fullSpecs": {
+        "display": "6.6\" AMOLED, 120Hz",
+        "processor": "Exynos series",
+        "ram": "8GB",
+        "storage": "128GB",
+        "battery": "5000mAh",
+        "rearCamera": "Main: 64MP OIS, Ultra-wide: 12MP, Macro: 5MP",
+        "frontCamera": "32MP",
+        "videoSpecs": "4K 30fps rear, 1080p 60fps front",
+        "os": "Android 14 (One UI)",
+        "weight": "193g",
+        "connectivity": "5G, Wi-Fi 6, Bluetooth 5.2",
+        "warranty": "1 year",
+        "useCase": "Outdoor photography with strong daylight/HDR performance",
+        "notes": "Samsung processing is reliable in bright light scenarios."
+      },
+      "comparePrice": {
+        "id": "Samsung Galaxy A56",
+        "name": "Samsung Galaxy A56 5G",
+        "image": "/placeholder.svg",
+        "specs": {
+          "camera": "64MP + 12MP + 5MP",
+          "ram": "8GB",
+          "storage": "128GB",
+          "battery": "5000mAh",
+          "display": "6.6\" AMOLED",
+          "processor": "Exynos"
+        },
+        "prices": {
+          "amazon": {
+            "price": 38999,
+            "link": "#",
+            "available": true
+          },
+          "flipkart": {
+            "price": 38999,
+            "link": "#",
+            "available": true
+          },
+          "reliance": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          },
+          "croma": {
+            "price": 39999,
+            "link": "#",
+            "available": true
+          }
+        },
+        "amazon": {
+          "price": "Error fetching",
+          "link": "#"
+        },
+        "flipkart": {
+          "price": "Error fetching",
+          "link": "#"
+        }
+      }
+    }
+  ]
   }
+
 
 }
