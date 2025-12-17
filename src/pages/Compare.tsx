@@ -1,144 +1,72 @@
 import { useState, useEffect } from "react";
-import { useSearchParams, useNavigate, Link } from "react-router-dom";
+import { useLocation, useSearchParams, useNavigate, Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { Search, X, ExternalLink, TrendingDown, Star, ArrowLeft } from "lucide-react";
+import { Search, X, ExternalLink, TrendingDown, Star, ArrowLeft, Smartphone } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-// Mock data for demonstration - in real app this would come from API/database
-const mockProducts = {
-  "best-phones-under-15000": [
-    {
-      id: "redmi-note-13",
-      name: "Redmi Note 13",
-      image: "/placeholder.svg",
-      specs: {
-        camera: "50MP + 8MP + 2MP",
-        ram: "6GB",
-        storage: "128GB",
-        battery: "5000mAh",
-        display: "6.67\" AMOLED",
-        processor: "Snapdragon 685"
-      },
-      prices: {
-        amazon: { price: 8999, link: "#", available: true },
-        flipkart: { price: 9199, link: "#", available: true },
-        reliance: { price: 9299, link: "#", available: false },
-        croma: { price: 9499, link: "#", available: true }
-      }
-    },
-    {
-      id: "realme-narzo-70",
-      name: "Realme Narzo 70",
-      image: "/placeholder.svg",
-      specs: {
-        camera: "50MP + 2MP",
-        ram: "6GB",
-        storage: "128GB",
-        battery: "5000mAh",
-        display: "6.7\" IPS LCD",
-        processor: "Dimensity 7050"
-      },
-      prices: {
-        amazon: { price: 9299, link: "#", available: true },
-        flipkart: { price: 9099, link: "#", available: true },
-        reliance: { price: 9399, link: "#", available: true },
-        croma: { price: 9599, link: "#", available: false }
-      }
-    },
-    {
-      id: "samsung-galaxy-m15",
-      name: "Samsung Galaxy M15",
-      image: "/placeholder.svg",
-      specs: {
-        camera: "50MP + 5MP + 2MP",
-        ram: "4GB",
-        storage: "128GB",
-        battery: "6000mAh",
-        display: "6.5\" Super AMOLED",
-        processor: "Dimensity 6100+"
-      },
-      prices: {
-        amazon: { price: 9799, link: "#", available: true },
-        flipkart: { price: 9999, link: "#", available: true },
-        reliance: { price: 10199, link: "#", available: true },
-        croma: { price: 10299, link: "#", available: true }
-      }
-    }
-  ]
-};
+// Store configuration
 
-const allProducts = [
-  ...mockProducts["best-phones-under-15000"],
-  // Add more products from other categories
-];
 
-const storeInfo = {
-  amazon: { name: "Amazon", color: "bg-orange-500" },
-  flipkart: { name: "Flipkart", color: "bg-blue-500" },
-  reliance: { name: "Reliance Digital", color: "bg-red-500" },
-  croma: { name: "Croma", color: "bg-green-500" }
-};
+interface PriceInfo {
+  price: string;
+  link: string;
+  available: boolean;
+  lastChecked: string;
+}
+
+interface Product {
+  id: number;
+  name: string;
+  image: string;
+  comparePrice: {
+    [key: string]: PriceInfo;
+  };
+  [key: string]: any;
+}
 
 export default function Compare() {
   const [searchParams] = useSearchParams();
-  const navigate = useNavigate();
-  const [selectedProducts, setSelectedProducts] = useState<any[]>([]);
-  const [searchTerm, setSearchTerm] = useState("");
-  const [searchResults, setSearchResults] = useState<any[]>([]);
-  const [showSearch, setShowSearch] = useState(false);
-  
+  const location = useLocation();
+  const { product: stateProduct, title: stateTitle } = location.state || {};
+
+  // Wrap single product in array for compatibility with existing loop
+  const products: Product[] = stateProduct ? [stateProduct] : [];
+
   // Check if user came from product landing page
   const fromProductLanding = searchParams.get("from") === "product-landing";
   const sourceUrl = searchParams.get("url");
 
-  useEffect(() => {
-    // Pre-fill products based on url
-    const url = searchParams.get("url");
-    if (url && mockProducts[url as keyof typeof mockProducts]) {
-      const urlProducts = mockProducts[url as keyof typeof mockProducts];
-      setSelectedProducts(urlProducts.slice(0, 3));
-    }
-  }, [searchParams]);
+  // Derive store keys from the first product if available
+  const storeKeys = products.length > 0
+    ? Object.keys(products[0].comparePrice || {})
+    : [];
 
-  useEffect(() => {
-    if (searchTerm) {
-      const results = allProducts.filter(product =>
-        product.name.toLowerCase().includes(searchTerm.toLowerCase()) &&
-        !selectedProducts.find(p => p.id === product.id)
-      );
-      setSearchResults(results);
-      setShowSearch(true);
-    } else {
-      setShowSearch(false);
-      setSearchResults([]);
-    }
-  }, [searchTerm, selectedProducts]);
-
-  const addProduct = (product: any) => {
-    if (selectedProducts.length < 4 && !selectedProducts.find(p => p.id === product.id)) {
-      setSelectedProducts([...selectedProducts, product]);
-      setSearchTerm("");
-    }
+  const parsePrice = (priceStr: string | number) => {
+    if (!priceStr || priceStr === "Price not found") return Infinity;
+    const str = String(priceStr);
+    return parseInt(str.replace(/[^0-9]/g, ''));
   };
 
-  const removeProduct = (productId: string) => {
-    setSelectedProducts(selectedProducts.filter(p => p.id !== productId));
-  };
-
-  const getBestPrice = (prices: any) => {
+  const getBestPrice = (prices: { [key: string]: PriceInfo }) => {
     const availablePrices = Object.entries(prices)
-      .filter(([_, info]: [string, any]) => info.available)
-      .map(([store, info]: [string, any]) => ({ store, ...info }));
-    
-    return availablePrices.reduce((best, current) => 
-      current.price < best.price ? current : best
+      .filter(([_, info]) => info.available && info.price !== "Price not found")
+      .map(([store, info]) => ({
+        store,
+        ...info,
+        parsedPrice: parsePrice(info.price)
+      }));
+
+    if (availablePrices.length === 0) return null;
+
+    return availablePrices.reduce((best, current) =>
+      current.parsedPrice < best.parsedPrice ? current : best
     );
   };
 
@@ -148,117 +76,48 @@ export default function Compare() {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
+
       <main className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="mb-8">
           {/* Back Navigation */}
           {fromProductLanding && sourceUrl ? (
-            <Link 
-              to={`/products/${sourceUrl}`} 
+            <Link
+              to={`/products/${sourceUrl}`}
               className="inline-flex items-center text-primary hover:text-primary-glow mb-6 transition-colors duration-300"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to {sourceUrl.replace("-", " ").replace(/\b\w/g, l => l.toUpperCase())}
             </Link>
           ) : (
-            <Link 
-              to="/" 
+            <Link
+              to="/"
               className="inline-flex items-center text-primary hover:text-primary-glow mb-6 transition-colors duration-300"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to Home
             </Link>
           )}
-          
+
           <div className="text-center">
             <h1 className="text-4xl font-bold mb-4">
-              {pageTitle ? `Compare ${pageTitle}` : "Compare Products"}
+              {stateTitle ? `Compare and get the Best price for ${stateTitle}` : "Compare Products"}
             </h1>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Compare specifications, prices, and find the best deals across multiple stores. 
+              Compare specifications, prices, and find the best deals across multiple stores.
               Get instant price comparison and detailed spec analysis.
             </p>
           </div>
         </div>
 
-        {/* Search Section */}
-        <Card className="mb-8">
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <Search className="h-5 w-5" />
-              Search & Add Products
-            </CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="relative">
-              <Input
-                placeholder="Search for products to compare..."
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-                className="pl-10"
-              />
-              <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-              
-              {showSearch && searchResults.length > 0 && (
-                <div className="absolute top-full left-0 right-0 bg-background border rounded-md mt-1 z-10 max-h-60 overflow-y-auto">
-                  {searchResults.map((product) => (
-                    <div
-                      key={product.id}
-                      className="p-3 hover:bg-accent cursor-pointer border-b last:border-b-0"
-                      onClick={() => addProduct(product)}
-                    >
-                      <div className="flex items-center gap-3">
-                        <img src={product.image} alt={product.name} className="w-12 h-12 object-cover rounded" />
-                        <div>
-                          <p className="font-medium">{product.name}</p>
-                          <p className="text-sm text-muted-foreground">
-                            Starting from ₹{Math.min(...Object.values(product.prices).filter((p: any) => p.available).map((p: any) => p.price))}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-            
-            {selectedProducts.length < 4 && (
-              <p className="text-sm text-muted-foreground mt-2">
-                You can compare up to 4 products. {4 - selectedProducts.length} slots remaining.
-              </p>
-            )}
-          </CardContent>
-        </Card>
-
-        {/* Selected Products */}
-        {selectedProducts.length > 0 && (
-          <div className="mb-6">
-            <h3 className="text-lg font-semibold mb-4">Selected Products ({selectedProducts.length}/4)</h3>
-            <div className="flex flex-wrap gap-2">
-              {selectedProducts.map((product) => (
-                <Badge key={product.id} variant="secondary" className="px-3 py-1">
-                  {product.name}
-                  <button
-                    onClick={() => removeProduct(product.id)}
-                    className="ml-2 hover:text-destructive"
-                  >
-                    <X className="h-3 w-3" />
-                  </button>
-                </Badge>
-              ))}
-            </div>
-          </div>
-        )}
-
         {/* Comparison Tables */}
-        {selectedProducts.length > 0 && (
+        {products.length > 0 ? (
           <Tabs defaultValue="price" className="w-full">
             <TabsList className="grid w-full grid-cols-2">
               <TabsTrigger value="price">Price Comparison</TabsTrigger>
-              <TabsTrigger value="specs">Full Specifications</TabsTrigger>
+              <TabsTrigger value="deals">Deals</TabsTrigger>
             </TabsList>
-            
+
             <TabsContent value="price" className="space-y-4">
               <Card>
                 <CardHeader>
@@ -273,15 +132,15 @@ export default function Compare() {
                       <TableHeader>
                         <TableRow>
                           <TableHead className="w-1/4">Product</TableHead>
-                          {Object.entries(storeInfo).map(([key, store]) => (
-                            <TableHead key={key} className="text-center">{store.name}</TableHead>
+                          {storeKeys.map((key) => (
+                            <TableHead key={key} className="text-center capitalize">{key}</TableHead>
                           ))}
                           <TableHead className="text-center">Best Deal</TableHead>
                         </TableRow>
                       </TableHeader>
                       <TableBody>
-                        {selectedProducts.map((product) => {
-                          const bestPrice = getBestPrice(product.prices);
+                        {products.map((product) => {
+                          const bestPrice = getBestPrice(product.comparePrice || {});
                           return (
                             <TableRow key={product.id}>
                               <TableCell>
@@ -289,25 +148,27 @@ export default function Compare() {
                                   <img src={product.image} alt={product.name} className="w-12 h-12 object-cover rounded" />
                                   <div>
                                     <p className="font-medium">{product.name}</p>
-                                    <p className="text-sm text-muted-foreground">{product.specs.ram} RAM</p>
+                                    <p className="text-sm text-muted-foreground">{product.fullSpecs?.ram || product.fullSpecs?.storage || ''}</p>
                                   </div>
                                 </div>
                               </TableCell>
-                              {Object.entries(storeInfo).map(([storeKey, store]) => {
-                                const storePrice = product.prices[storeKey];
+                              {storeKeys.map((storeKey) => {
+                                const storePrice = product.comparePrice?.[storeKey] || { available: false };
+                                const isBestPrice = bestPrice && storePrice.price === bestPrice.price && storePrice.available;
+
                                 return (
                                   <TableCell key={storeKey} className="text-center">
-                                    {storePrice.available ? (
+                                    {storePrice.available && storePrice.price !== "Price not found" ? (
                                       <div className="space-y-2">
                                         <p className={cn(
                                           "font-semibold",
-                                          storePrice.price === bestPrice.price ? "text-green-600" : ""
+                                          isBestPrice ? "text-green-600" : ""
                                         )}>
-                                          ₹{storePrice.price.toLocaleString()}
+                                          {storePrice.price}
                                         </p>
                                         <Button
                                           size="sm"
-                                          variant={storePrice.price === bestPrice.price ? "default" : "outline"}
+                                          variant={isBestPrice ? "default" : "outline"}
                                           className="w-full"
                                           asChild
                                         >
@@ -324,15 +185,21 @@ export default function Compare() {
                                 );
                               })}
                               <TableCell className="text-center">
-                                <div className="space-y-2">
-                                  <div className="flex items-center justify-center gap-1">
-                                    <Star className="h-4 w-4 text-yellow-500 fill-current" />
-                                    <span className="text-green-600 font-bold">₹{bestPrice.price.toLocaleString()}</span>
+                                {bestPrice ? (
+                                  <div className="space-y-2">
+                                    <div className="flex items-center justify-center gap-1">
+                                      <Star className="h-4 w-4 text-yellow-500 fill-current" />
+                                      <span className="text-green-600 font-bold">{bestPrice.price}</span>
+                                    </div>
+                                    <Link to={bestPrice.link} target="_blank" className="inline-block">
+                                      <Badge variant="secondary" className="text-xs hover:bg-secondary/80 cursor-pointer capitalize">
+                                        {bestPrice.store}
+                                      </Badge>
+                                    </Link>
                                   </div>
-                                  <Badge variant="secondary" className="text-xs">
-                                    {storeInfo[bestPrice.store as keyof typeof storeInfo].name}
-                                  </Badge>
-                                </div>
+                                ) : (
+                                  <span className="text-muted-foreground text-sm">No deals</span>
+                                )}
                               </TableCell>
                             </TableRow>
                           );
@@ -343,63 +210,51 @@ export default function Compare() {
                 </CardContent>
               </Card>
             </TabsContent>
-            
-            <TabsContent value="specs" className="space-y-4">
+
+            <TabsContent value="deals" className="space-y-4">
               <Card>
                 <CardHeader>
-                  <CardTitle>Detailed Specifications Comparison</CardTitle>
+                  <CardTitle>Deals</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="overflow-x-auto">
-                    <Table>
-                      <TableHeader>
-                        <TableRow>
-                          <TableHead className="w-1/4">Specification</TableHead>
-                          {selectedProducts.map((product) => (
-                            <TableHead key={product.id} className="text-center min-w-48">
-                              <div className="space-y-2">
-                                <img src={product.image} alt={product.name} className="w-16 h-16 object-cover rounded mx-auto" />
-                                <p className="font-medium">{product.name}</p>
-                              </div>
-                            </TableHead>
-                          ))}
-                        </TableRow>
-                      </TableHeader>
-                      <TableBody>
-                        {Object.entries(selectedProducts[0]?.specs || {}).map(([specKey, _]) => (
-                          <TableRow key={specKey}>
-                            <TableCell className="font-medium capitalize">
-                              {specKey.replace(/([A-Z])/g, ' $1').trim()}
-                            </TableCell>
-                            {selectedProducts.map((product) => (
-                              <TableCell key={product.id} className="text-center">
-                                {product.specs[specKey]}
-                              </TableCell>
-                            ))}
-                          </TableRow>
-                        ))}
-                      </TableBody>
-                    </Table>
+                  <div className="text-center py-12">
+                    <p className="text-muted-foreground text-lg">No deals found for now</p>
                   </div>
                 </CardContent>
               </Card>
             </TabsContent>
           </Tabs>
-        )}
+        ) : (
+          <Card className="text-center py-16 bg-gradient-card border-none shadow-lg">
+            <CardContent className="space-y-8">
+              <div className="flex justify-center mb-6">
+                <div className="p-4 bg-primary/10 rounded-full">
+                  <TrendingDown className="h-12 w-12 text-primary" />
+                </div>
+              </div>
 
-        {selectedProducts.length === 0 && (
-          <Card className="text-center py-12">
-            <CardContent>
-              <Search className="h-16 w-16 text-muted-foreground mx-auto mb-4" />
-              <h3 className="text-xl font-semibold mb-2">Start Your Comparison</h3>
-              <p className="text-muted-foreground mb-6 max-w-md mx-auto">
-                Search and add products above to begin comparing specifications and prices across multiple stores.
-              </p>
-              {url && (
-                <p className="text-sm text-muted-foreground">
-                  Products from "{pageTitle}" will be auto-loaded shortly.
+              <div className="space-y-4 max-w-lg mx-auto">
+                <h3 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                  Start Comparing
+                </h3>
+                <p className="text-xl text-muted-foreground">
+                  Compare prices of your selected product across trusted stores
                 </p>
-              )}
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
+                <Button size="lg" variant="default" asChild className="px-8">
+                  <a href="/#popular-categories">
+                    <Smartphone className="mr-2 h-5 w-5" />
+                    Browse Popular Category
+                  </a>
+                </Button>
+                <Button size="lg" variant="outline" asChild className="px-8">
+                  <Link to="/categories">
+                    Browse Categories
+                  </Link>
+                </Button>
+              </div>
             </CardContent>
           </Card>
         )}

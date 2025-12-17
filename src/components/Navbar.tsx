@@ -37,11 +37,10 @@ const Navbar = () => {
                 <Link
                   key={item.name}
                   to={item.path}
-                  className={`px-3 py-2 rounded-md text-sm font-medium transition-all duration-smooth hover:scale-105 ${
-                    isActive(item.path)
+                  className={`px-3 py-2 rounded-md text-sm font-medium transition-all duration-smooth hover:scale-105 ${isActive(item.path)
                       ? "bg-primary text-primary-foreground shadow-button"
                       : "text-foreground hover:text-primary hover:bg-muted"
-                  }`}
+                    }`}
                 >
                   {item.name}
                 </Link>
@@ -81,11 +80,10 @@ const Navbar = () => {
               <Link
                 key={item.name}
                 to={item.path}
-                className={`block px-3 py-2 rounded-md text-base font-medium transition-all duration-smooth ${
-                  isActive(item.path)
+                className={`block px-3 py-2 rounded-md text-base font-medium transition-all duration-smooth ${isActive(item.path)
                     ? "bg-primary text-primary-foreground"
                     : "text-foreground hover:text-primary hover:bg-muted"
-                }`}
+                  }`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.name}

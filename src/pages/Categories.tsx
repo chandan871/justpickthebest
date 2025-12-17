@@ -2,11 +2,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import CategoryCard from "@/components/CategoryCard";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { 
-  Smartphone, 
-  Laptop, 
-  Headphones, 
-  Gamepad2, 
+import {
+  Smartphone,
+  Laptop,
+  Headphones,
+  Gamepad2,
   Watch,
   RotateCcw,
   RefreshCw,
@@ -15,9 +15,49 @@ import {
   ShoppingCart
 } from "lucide-react";
 
-import categoryData from '../data/categories.json';
+import { useState, useEffect } from 'react';
+
+interface CategoryItem {
+  title: string;
+  description: string;
+  highlight: string;
+  url: string;
+}
+
+interface Category {
+  title: string;
+  items: CategoryItem[];
+  gradient: string;
+}
+
+interface CategoriesData {
+  [key: string]: Category;
+}
 
 const Categories = () => {
+  const [categories, setCategories] = useState<CategoriesData | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const fetchCategories = async () => {
+      try {
+        const response = await fetch('https://cdn.jsdelivr.net/gh/chandan871/products-api/categories.json');
+        if (!response.ok) {
+          throw new Error('Failed to fetch categories');
+        }
+        const data = await response.json();
+        setCategories(data);
+      } catch (err) {
+        console.error(err);
+        setError('Failed to load categories. Please try again later.');
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchCategories();
+  }, []);
   // Icon mapping for categories
   const getCategoryIcon = (category: string) => {
     switch (category.toLowerCase()) {
@@ -45,7 +85,7 @@ const Categories = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
+
       {/* Header */}
       <section className="bg-gradient-card border-b border-border">
         <div className="container mx-auto px-4 py-16">
@@ -62,34 +102,43 @@ const Categories = () => {
 
       {/* Categories Sections */}
       <div className="container mx-auto px-4 py-16 space-y-16">
-        {Object.entries(categoryData).map(([key, category]) => (
-          <section key={key} className="space-y-8">
-            {/* Category Header */}
-            <div className="flex items-center mb-8">
-              <div className="p-3 bg-primary/20 rounded-lg mr-4">
-                {getCategoryIcon(key)}
+        {loading ? (
+          <div className="flex justify-center items-center py-20">
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
+          </div>
+        ) : error ? (
+          <div className="text-center py-20">
+            <p className="text-red-500 text-xl">{error}</p>
+          </div>
+        ) : (
+          categories && Object.entries(categories).map(([key, category]) => (
+            <section key={key} className="space-y-8">
+              {/* Category Header */}
+              <div className="flex items-center mb-8">
+                <div className="p-3 bg-primary/20 rounded-lg mr-4">
+                  {getCategoryIcon(key)}
+                </div>
+                <h2 className="text-3xl font-bold text-foreground">
+                  {category.title}
+                </h2>
               </div>
-              <h2 className="text-3xl font-bold text-foreground">
-                {category.title}
-              </h2>
-            </div>
 
-            {/* Category Cards Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {category.items.map((item, index) => (
-                <CategoryCard
-                  key={index}
-                  title={item.title}
-                  description={item.description}
-                  highlight={item.highlight}
-                  url={item.url}
-                  icon={getCategoryIcon(key)}
-                  gradient={category.gradient}
-                />
-              ))}
-            </div>
-          </section>
-        ))}
+              {/* Category Cards Grid */}
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {category.items.map((item, index) => (
+                  <CategoryCard
+                    key={index}
+                    title={item.title}
+                    description={item.description}
+                    highlight={item.highlight}
+                    url={item.url}
+                    icon={getCategoryIcon(key)}
+                    gradient={category.gradient}
+                  />
+                ))}
+              </div>
+            </section>
+          )))}
       </div>
 
       <Footer />

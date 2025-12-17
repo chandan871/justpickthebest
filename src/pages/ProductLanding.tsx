@@ -9,11 +9,11 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/component
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useParams, Link } from "react-router-dom";
 import { useState, useEffect } from "react";
-import { 
-  ArrowLeft, 
-  Award, 
-  ExternalLink, 
-  CheckCircle, 
+import {
+  ArrowLeft,
+  Award,
+  ExternalLink,
+  CheckCircle,
   XCircle,
   Star,
   Smartphone,
@@ -119,7 +119,12 @@ const ProductLanding = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await fetch('/src/data/products.json');
+        const response = await fetch('https://cdn.jsdelivr.net/gh/chandan871/products-api/products.json');
+
+        if (!response.ok) {
+          throw new Error('Failed to fetch product data');
+        }
+
         const data = await response.json();
         // Transform the image paths to include /src prefix
         Object.keys(data).forEach(key => {
@@ -241,7 +246,7 @@ const ProductLanding = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
+
       {/* Header */}
       <section className="bg-gradient-card border-b border-border">
         <div className="container mx-auto px-4 py-16">
@@ -249,7 +254,7 @@ const ProductLanding = () => {
             <ArrowLeft className="mr-2 h-4 w-4" />
             Back to Home
           </Link>
-          
+
           <div className="flex items-center mb-4">
             <div className="p-3 bg-primary/20 rounded-lg mr-4">
               {getCategoryIcon(data.category)}
@@ -274,8 +279,8 @@ const ProductLanding = () => {
                 <div className="block sm:hidden mb-4">
                   <div className="flex justify-center">
                     <div className="w-48 h-48 bg-gradient-subtle rounded-lg flex items-center justify-center overflow-hidden">
-                      <img 
-                        src={product.image} 
+                      <img
+                        src={product.image}
                         alt={product.name}
                         className="w-full h-full object-contain hover:scale-105 transition-transform duration-smooth"
                       />
@@ -308,9 +313,9 @@ const ProductLanding = () => {
                         )}
                         <div className="flex items-center">
                           {[...Array(5)].map((_, i) => (
-                            <Star 
-                              key={i} 
-                              className={`h-4 w-4 ${i < Math.floor(product.rating) ? 'text-warning fill-current' : 'text-muted-foreground'}`} 
+                            <Star
+                              key={i}
+                              className={`h-4 w-4 ${i < Math.floor(product.rating) ? 'text-warning fill-current' : 'text-muted-foreground'}`}
                             />
                           ))}
                           <span className="ml-2 text-sm text-muted-foreground">({product.rating})</span>
@@ -326,19 +331,19 @@ const ProductLanding = () => {
                   </div>
                 </div>
               </CardHeader>
-              
+
               <CardContent className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 {/* Desktop Image - Hidden on mobile */}
                 <div className="hidden sm:flex justify-center lg:justify-start">
                   <div className="w-48 h-48 md:w-56 md:h-56 lg:w-full lg:h-64 bg-gradient-subtle rounded-lg flex items-center justify-center overflow-hidden">
-                    <img 
-                      src={product.image} 
+                    <img
+                      src={product.image}
                       alt={product.name}
                       className="w-full h-full object-contain hover:scale-105 transition-transform duration-smooth"
                     />
                   </div>
                 </div>
-                
+
                 {/* Left Column - Product Details */}
                 <div className="lg:col-span-2 space-y-6">
                   {/* Highlights */}
@@ -382,7 +387,7 @@ const ProductLanding = () => {
                         ))}
                       </ul>
                     </div>
-                    
+
                     <div>
                       <h4 className="font-semibold text-lg mb-3 text-destructive">❌ Cons</h4>
                       <ul className="space-y-2">
@@ -417,7 +422,10 @@ const ProductLanding = () => {
                     </div>
                     <div className="mt-3 flex flex-col sm:flex-row gap-3">
                       <Button variant="secondary" className="flex-1" asChild>
-                        <Link to={`/compare?url=${url}&from=product-landing`}>
+                        <Link
+                          to={`/compare?url=${url}&from=product-landing`}
+                          state={{ product: product, title: product.name }}
+                        >
                           Compare Prices
                         </Link>
                       </Button>
@@ -548,7 +556,7 @@ const ProductLanding = () => {
                         </TableCell>
                       </TableRow>
                     ))}
-                    
+
                     {/* Next 5 Products in Comparison */}
                     {showNext5InComparison && next5Products.map((product, index) => (
                       <TableRow key={product.id} className="border-border/30">
@@ -589,7 +597,7 @@ const ProductLanding = () => {
                   </TableBody>
                 </Table>
               </div>
-              
+
               {/* Expand Next 5 in Comparison */}
               {next5Products.length > 0 && (
                 <div className="text-center mt-6">
@@ -626,7 +634,7 @@ const ProductLanding = () => {
             Common questions about {data.title.toLowerCase()}
           </p>
         </div>
-        
+
         <div className="max-w-4xl mx-auto">
           <Accordion type="single" collapsible className="space-y-4">
             {getFAQs().map((faq, index) => (
@@ -641,7 +649,7 @@ const ProductLanding = () => {
             ))}
           </Accordion>
         </div>
-        
+
         {/* JSON-LD Schema for FAQ */}
         <script
           type="application/ld+json"
@@ -673,7 +681,7 @@ const ProductLanding = () => {
               Explore more phone categories that might interest you
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {relatedCategories.map((categoryItem, index) => (
               <Link to={`/products/${categoryItem.url}`} key={index}>
