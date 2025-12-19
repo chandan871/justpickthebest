@@ -1,6 +1,6 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import WhyGadgetGuru from "@/components/WhyGadgetGuru";
+import WhyJustPickTheBest from "@/components/WhyJustPickTheBest";
 import CategoryCard from "@/components/CategoryCard";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -243,8 +243,8 @@ const Index = () => {
       {/* Hero Section */}
       <HeroSection />
 
-      {/* Why GadgetGuru Section */}
-      <WhyGadgetGuru />
+      {/* Why JustPickTheBest Section */}
+      <WhyJustPickTheBest />
 
       {/* Categories Section */}
       <section id="popular-categories" className="py-20 px-4 sm:px-6 lg:px-8">

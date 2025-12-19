@@ -47,14 +47,14 @@ const Terms = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <title>Terms of Service - GadgetHub</title>
-      <meta 
-        name="description" 
-        content="Read GadgetHub's Terms of Service to understand the rules and guidelines for using our website and services." 
+      <title>Terms of Service - JustPickTheBest</title>
+      <meta
+        name="description"
+        content="Read JustPickTheBest's Terms of Service to understand the rules and guidelines for using our website and services."
       />
-      
+
       <Navbar />
-      
+
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <header className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
@@ -68,7 +68,7 @@ const Terms = () => {
         <Card className="mb-8">
           <CardContent className="p-8">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Welcome to GadgetHub. By using our website, you agree to the following terms and conditions.
+              Welcome to JustPickTheBest. By using our website, you agree to the following terms and conditions.
             </p>
           </CardContent>
         </Card>

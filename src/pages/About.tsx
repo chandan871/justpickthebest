@@ -16,7 +16,7 @@ const About = () => {
       setTimeout(() => {
         const element = document.getElementById(hash);
         if (element) {
-          element.scrollIntoView({ 
+          element.scrollIntoView({
             behavior: 'smooth',
             block: 'start'
           });
@@ -58,15 +58,15 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       {/* SEO Meta Tags */}
-      <title>About GadgetHub - Your Trusted Product Comparison Platform</title>
-      <meta 
-        name="description" 
-        content="Learn about GadgetHub's mission to help you find the best products at the best prices. Discover how we simplify your shopping journey with curated product comparisons and deals." 
+      <title>About JustPickTheBest - Your Trusted Product Comparison Platform</title>
+      <meta
+        name="description"
+        content="Learn about JustPickTheBest's mission to help you find the best products at the best prices. Discover how we simplify your shopping journey with curated product comparisons and deals."
       />
-      <meta name="keywords" content="about gadgethub, product comparison, best deals, gadget reviews, affiliate disclosure" />
-      
+      <meta name="keywords" content="about justpickthebest, product comparison, best deals, gadget reviews, affiliate disclosure" />
+
       <Navbar />
-      
+
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Hero Section */}
         <header className="text-center mb-16">
@@ -83,7 +83,7 @@ const About = () => {
           {aboutData.sections.map((section, index) => (
             <Card key={index} className="overflow-hidden">
               <CardContent className="p-8">
-                <h2 
+                <h2
                   id={section.heading.toLowerCase().replace(/\s+/g, '-')}
                   className="text-2xl font-bold mb-4 text-foreground scroll-mt-24"
                 >

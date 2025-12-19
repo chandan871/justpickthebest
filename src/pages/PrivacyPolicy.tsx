@@ -51,14 +51,14 @@ const PrivacyPolicy = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <title>Privacy Policy - GadgetHub</title>
-      <meta 
-        name="description" 
-        content="Learn how GadgetHub collects, uses, and protects your information. Read our comprehensive privacy policy." 
+      <title>Privacy Policy - JustPickTheBest</title>
+      <meta
+        name="description"
+        content="Learn how JustPickTheBest collects, uses, and protects your information. Read our comprehensive privacy policy."
       />
-      
+
       <Navbar />
-      
+
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <header className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">

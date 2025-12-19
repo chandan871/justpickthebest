@@ -35,14 +35,14 @@ const CookiePolicy = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <title>Cookie Policy - GadgetHub</title>
-      <meta 
-        name="description" 
-        content="Learn about how GadgetHub uses cookies to improve your browsing experience and track affiliate links." 
+      <title>Cookie Policy - JustPickTheBest</title>
+      <meta
+        name="description"
+        content="Learn about how JustPickTheBest uses cookies to improve your browsing experience and track affiliate links."
       />
-      
+
       <Navbar />
-      
+
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <header className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
@@ -56,7 +56,7 @@ const CookiePolicy = () => {
         <Card className="mb-8">
           <CardContent className="p-8">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              This Cookie Policy explains how GadgetHub uses cookies to improve your browsing experience.
+              This Cookie Policy explains how JustPickTheBest uses cookies to improve your browsing experience.
             </p>
           </CardContent>
         </Card>

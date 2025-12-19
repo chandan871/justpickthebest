@@ -1,73 +1,68 @@
-# Welcome to your Lovable project
+# JustPickTheBest
 
-## Project info
+A modern product comparison and deal-finding platform built with React, TypeScript, and Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/fd6a5b88-8464-46d3-9836-bf2f921ad8b2
+## 🚀 Features
 
-## How can I edit this code?
+- **Product Comparisons**: Compare specs and prices across multiple products
+- **Category Browsing**: Discover curated lists of the best gadgets in every category
+- **Price Tracking**: Find the best deals from Amazon, Flipkart, and other retailers
+- **Mobile Responsive**: Optimized for all screen sizes
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **Frontend**: React 18 + TypeScript
+- **Styling**: Tailwind CSS
+- **Build Tool**: Vite
+- **UI Components**: shadcn/ui + Radix UI
+- **Routing**: React Router
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/fd6a5b88-8464-46d3-9836-bf2f921ad8b2) and start prompting.
+## 📦 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js 18+ and npm installed ([install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/justpickthebest.git
 
-Follow these steps:
+# Navigate to the project directory
+cd justpickthebest
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Install dependencies
+npm install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will be available at `http://localhost:5173`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📁 Project Structure
 
-**Use GitHub Codespaces**
+```
+src/
+├── components/     # Reusable UI components
+├── pages/          # Page components (Home, About, Categories, etc.)
+├── data/           # JSON data files for products
+├── lib/            # Utility functions
+└── hooks/          # Custom React hooks
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🔧 Available Scripts
 
-## What technologies are used for this project?
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
 
-This project is built with:
+## 📄 License
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+This project is private and proprietary.
 
-## How can I deploy this project?
+## 📧 Contact
 
-Simply open [Lovable](https://lovable.dev/projects/fd6a5b88-8464-46d3-9836-bf2f921ad8b2) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+For questions or suggestions, reach out at info@justpickthebest.com

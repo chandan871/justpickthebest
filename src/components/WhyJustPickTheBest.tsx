@@ -1,6 +1,6 @@
 import { Shield, Search, Gift, TrendingUp } from "lucide-react";
 
-const WhyGadgetGuru = () => {
+const WhyJustPickTheBest = () => {
   const features = [
     {
       icon: <Shield className="h-8 w-8 text-primary" />,
@@ -25,7 +25,7 @@ const WhyGadgetGuru = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="bg-gradient-primary bg-clip-text text-transparent">
-              Why GadgetGuru?
+              Why JustPickTheBest?
             </span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -36,7 +36,7 @@ const WhyGadgetGuru = () => {
         {/* Features Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
           {features.map((feature, index) => (
-            <div 
+            <div
               key={index}
               className="text-center p-8 rounded-2xl bg-card/50 backdrop-blur-sm border border-border/50 hover:border-primary/20 transition-all duration-300 hover:scale-105"
             >
@@ -91,4 +91,4 @@ const WhyGadgetGuru = () => {
   );
 };
 
-export default WhyGadgetGuru;
+export default WhyJustPickTheBest;
