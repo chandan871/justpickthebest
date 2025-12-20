@@ -58,6 +58,33 @@ const Categories = () => {
 
     fetchCategories();
   }, []);
+
+  // Dynamic SEO for Categories page
+  useEffect(() => {
+    // Update document title
+    document.title = 'All Categories – Top 5 & Top 10 Product Picks (2025) | JustPickTheBest';
+
+    // Update meta description
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', 'Browse all product categories – phones, laptops, smartwatches, cameras & more. Find top 5 & top 10 picks with best deals on Amazon & Flipkart. Updated for 2025.');
+    }
+
+    // Update Open Graph tags
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogTitle) {
+      ogTitle.setAttribute('content', 'All Categories – Top 5 & Top 10 Product Picks (2025) | JustPickTheBest');
+    }
+    if (ogDescription) {
+      ogDescription.setAttribute('content', 'Browse all product categories – phones, laptops, smartwatches, cameras & more. Find top 5 & top 10 picks with best deals on Amazon & Flipkart. Updated for 2025.');
+    }
+
+    // Cleanup
+    return () => {
+      document.title = 'JustPickTheBest – Top 5 & Top 10 Product Picks in India';
+    };
+  }, []);
   // Icon mapping for categories
   const getCategoryIcon = (category: string) => {
     switch (category.toLowerCase()) {

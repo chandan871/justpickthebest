@@ -150,6 +150,37 @@ const ProductLanding = () => {
 
   const data = url && productData ? productData[url] : null;
 
+  // Dynamic SEO - Update document title and meta description
+  useEffect(() => {
+    if (data) {
+      // Update document title with SEO-optimized pattern
+      const pageTitle = `${data.title} – Top 5 & Top 10 Picks (2025) | JustPickTheBest`;
+      document.title = pageTitle;
+
+      // Update meta description
+      const metaDescription = document.querySelector('meta[name="description"]');
+      const descriptionContent = `${data.subtitle}. Compare specs, prices & find the best deals on Amazon & Flipkart. Updated for 2025.`;
+      if (metaDescription) {
+        metaDescription.setAttribute('content', descriptionContent);
+      }
+
+      // Update Open Graph tags for social sharing
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      const ogDescription = document.querySelector('meta[property="og:description"]');
+      if (ogTitle) {
+        ogTitle.setAttribute('content', pageTitle);
+      }
+      if (ogDescription) {
+        ogDescription.setAttribute('content', descriptionContent);
+      }
+    }
+
+    // Cleanup - restore default title when leaving the page
+    return () => {
+      document.title = 'JustPickTheBest – Top 5 & Top 10 Product Picks in India';
+    };
+  }, [data]);
+
   // Get FAQs from product data
   const getFAQs = () => {
     return data?.faqs || [];

@@ -24,6 +24,29 @@ const About = () => {
       }, 100);
     }
   }, [location.hash]);
+
+  // Dynamic SEO for About page
+  useEffect(() => {
+    document.title = 'About JustPickTheBest – Your Trusted Product Comparison Platform';
+
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', 'Learn about JustPickTheBest\'s mission to help you find the best products at the best prices. Discover how we simplify your shopping journey with curated product comparisons and deals.');
+    }
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogTitle) {
+      ogTitle.setAttribute('content', 'About JustPickTheBest – Your Trusted Product Comparison Platform');
+    }
+    if (ogDescription) {
+      ogDescription.setAttribute('content', 'Learn about JustPickTheBest\'s mission to help you find the best products at the best prices. Discover how we simplify your shopping journey with curated product comparisons and deals.');
+    }
+
+    return () => {
+      document.title = 'JustPickTheBest – Top 5 & Top 10 Product Picks in India';
+    };
+  }, []);
   const aboutData = {
     title: "About Us",
     intro: "Helping you find the best product and the best price in one place.",
@@ -57,14 +80,6 @@ const About = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* SEO Meta Tags */}
-      <title>About JustPickTheBest - Your Trusted Product Comparison Platform</title>
-      <meta
-        name="description"
-        content="Learn about JustPickTheBest's mission to help you find the best products at the best prices. Discover how we simplify your shopping journey with curated product comparisons and deals."
-      />
-      <meta name="keywords" content="about justpickthebest, product comparison, best deals, gadget reviews, affiliate disclosure" />
-
       <Navbar />
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
