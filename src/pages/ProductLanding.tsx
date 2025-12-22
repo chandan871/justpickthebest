@@ -715,15 +715,14 @@ const ProductLanding = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {relatedCategories.map((categoryItem, index) => (
-              <Link to={`/products/${categoryItem.url}`} key={index}>
-                <CategoryCard
-                  title={categoryItem.title}
-                  description={categoryItem.description}
-                  highlight={categoryItem.highlight}
-                  url={categoryItem.url}
-                  gradient={categoryItem.gradient}
-                />
-              </Link>
+              <CategoryCard
+                key={index}
+                title={categoryItem.title}
+                description={categoryItem.description}
+                highlight={categoryItem.highlight}
+                url={categoryItem.url}
+                gradient={categoryItem.gradient}
+              />
             ))}
           </div>
         </div>

@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Cookie } from "lucide-react";
+import { initializeGA, trackPageView } from "@/utils/analytics";
 
 const CookieConsent = () => {
   const [showConsent, setShowConsent] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
     const cookieAccepted = localStorage.getItem("cookieAccepted");
@@ -15,12 +17,20 @@ const CookieConsent = () => {
         setShowConsent(true);
       }, 500);
       return () => clearTimeout(timer);
+    } else {
+      // Determine if we need to init here for returning users who already accepted?
+      // Actually, App-wide tracker will handle returning users. 
+      // This component is mostly for the banner.
     }
   }, []);
 
   const handleAccept = () => {
     localStorage.setItem("cookieAccepted", "true");
     setShowConsent(false);
+
+    // Initialize GA (safe to call multiple times) and track current page
+    initializeGA();
+    trackPageView(location.pathname + location.search);
   };
 
   return (
